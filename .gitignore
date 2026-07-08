@@ -1,19 +1,19 @@
 .DS_Store
-__pycache__/
-*.pyc
+*.swp
+*.swo
 
-daily_product_idea_scanner/.venv/
-daily_product_idea_scanner/scripts/__pycache__/
-daily_product_idea_scanner/logs/*.log
-daily_product_idea_scanner/logs/*.log.*
-daily_product_idea_scanner/output/archive/*_product_ideas_*.md
-
-# Runtime/local state
-job_scanner/logs/*.log
-job_scanner/logs/*.log.*
-job_scanner/.venv/
+# Editor/local state
 .obsidian/workspace.json
 
-# Xcode user-specific files
-xcuserdata/
-*.xcuserstate
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# JavaScript package installs
+node_modules/
+
+# OS/editor metadata
+.idea/
+.vscode/.ropeproject/
