@@ -1,0 +1,5016 @@
+{
+  "items": {
+    "001d18d2312d825dc27d54bde1cbd664964674f3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 31,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "MCP Server by Picsart",
+      "url": "https://theresanaiforthat.com/ai/mcp-server-by-picsart"
+    },
+    "006b6f055874da6934388adb585f655d1f7e4004": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Radicle: P2P Git Replication with Git Native Issues and Patches",
+      "url": "https://radicle.dev/"
+    },
+    "011ef186883d97f6749c337b798d38951ccdb6c9": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 42,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Katalyst",
+      "url": "https://www.producthunt.com/products/katalyst"
+    },
+    "0168c017154bbe35a224ef1042b8c6edc037a8f9": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "赛博领鸡蛋：一款隐藏的 16+ 真人互动影游[7月13截止]",
+      "url": "https://www.appinn.com/eggs-coser-5"
+    },
+    "01e478ba125afa0c8a152dffa4c867cb312e0121": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    "02e5b45c3e8b6d7a144d8ac8207f3e4d36f4aa31": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "全部主题",
+      "url": "https://www.v2ex.com/go/create"
+    },
+    "0370d249bfd44982b69a9abdd469811a8649e629": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "有没有关于程序员的网络小说？",
+      "url": "https://www.v2ex.com/t/1225490"
+    },
+    "044dcbb4f888a9fa4984e75fa64dd3fc52b26229": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 61,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "How to Build Custom Chatbot Development Services That Scale with RAG, Node.js, and AWS",
+      "url": "https://dev.to/dixit_angiras_1f2a7cb300d/how-to-build-custom-chatbot-development-services-that-scale-with-rag-nodejs-and-aws-499g"
+    },
+    "046ffab8c42f30b7806614d31f25ed7fefa103bd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "Modeinspect",
+      "url": "https://theresanaiforthat.com/ai/modeinspect"
+    },
+    "050755a67194a60bb37588df0b7e2dfb69b562c6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "nikitabobko/AeroSpace",
+      "url": "https://github.com/nikitabobko/AeroSpace"
+    },
+    "0591c229dc21d997d45dfdafa9b63145a5f577de": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "AI Tech Packs",
+      "url": "https://theresanaiforthat.com/ai/ai-tech-packs"
+    },
+    "06e9b22dab2b8e9adb187de33849a206a87fa206": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "OpenSSH 10.4 发布",
+      "url": "https://www.oschina.net/news/471521/openssh-10-4-released"
+    },
+    "080424c46589759d4e616731d4418286733c3a07": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "3597",
+      "url": "https://www.v2ex.com/go/programmer?p=3597"
+    },
+    "085168617c592a1bcc4288b7756a204fa577b674": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Toku Reader",
+      "url": "https://www.producthunt.com/products/toku-reader"
+    },
+    "09558b18833503d45daa9b64d79848e17e91ab8a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "maocat",
+      "url": "https://www.v2ex.com/member/maocat"
+    },
+    "09904d9e230be28adf6b89eaf1c6795decd63813": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 26,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "Claude",
+      "url": "https://www.futurepedia.io/tool/claude"
+    },
+    "099a13552894ba785b964223eeb818a9f8053e01": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "In Praise of Observational Evidence",
+      "url": "https://news.ycombinator.com/item?id=48748522"
+    },
+    "0ad9e2236b480bd14b662b3e82c07ff6a6c2ec41": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "oomol-lab/open-connector",
+      "url": "https://trendshift.io/repositories/73900"
+    },
+    "0b04a46dbdec221dbb02abd48e56f62e16b751d7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# code assistant",
+      "url": "https://www.futurepedia.io/ai-tools/code-assistant"
+    },
+    "0b3fef12db0e3d503aca9a13cb2c6b2c3f3074e0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Termi Protocol",
+      "url": "https://www.producthunt.com/products/termi-protocol"
+    },
+    "0b8bac9556af74b6a711956b1cbfd275a5af0d45": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "Yishanshan",
+      "url": "https://www.v2ex.com/member/Yishanshan"
+    },
+    "0c6a964f332c3bef52de0e092be9db2c7919d7cd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "独立开发之路折戟，苹果开发者直接封号！在线求助",
+      "url": "https://www.v2ex.com/t/1222395"
+    },
+    "0c937fa5f5a58e67a17aa271853ce01ca1498717": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "luchengdst",
+      "url": "https://www.v2ex.com/member/luchengdst"
+    },
+    "0de987466c0ac939917388f79dba7b9253410ad7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "http://asciiwwdc.com",
+      "url": "http://asciiwwdc.com/"
+    },
+    "0e5044e82a0c2e670bf2ec6ffe6db2b7f1dc4daf": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "ReactOS \"Open-Source Windows\" Project Now Capable Of Running Half-Life 2",
+      "url": "https://www.phoronix.com/news/Half-Life-2-ReactOS"
+    },
+    "0f2957d03343a8336aab18fee338fe6a1eed7857": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "ufan0",
+      "url": "https://www.v2ex.com/member/ufan0"
+    },
+    "0f3db445501a3dc2fe7cad9f70cfcc3d6fd4ffd7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "独立开发，苹果封号问题复盘",
+      "url": "https://www.v2ex.com/t/1222595"
+    },
+    "10d9f0a61b5fe2ee9590e7bcc20cd48003536b0e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 47,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "open-connector：自托管的 AI Agent 认证网关",
+      "url": "https://www.v2ex.com/t/1225295"
+    },
+    "113df636d51a3812b63e978b98012a070ab3db52": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "今天 16:08 回答",
+      "url": "https://segmentfault.com/q/1010000047939328/a-1020000047984685"
+    },
+    "116f7b4fff0674316671445fa690ba868061b207": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "全部主题",
+      "url": "https://www.v2ex.com/go/programmer"
+    },
+    "118bc65dba6fcd6edc94083e19885ff261bab71d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Astryx",
+      "url": "https://www.producthunt.com/products/meta"
+    },
+    "11bff00c686468733a89594db2c5c8aa264f6868": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "ThroughTheGrapevine",
+      "url": "https://theresanaiforthat.com/ai/throughthegrapevine"
+    },
+    "12ebce6bb8c3235a92b419a6001c847241ec6e7e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Dolosse – a South African invention used over the world",
+      "url": "https://news.ycombinator.com/item?id=48786124"
+    },
+    "132205441965d4227f01df0331c89c8d0b584961": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "Usagi-org/ai-goofish-monitor",
+      "url": "https://ossinsight.io/analyze/Usagi-org/ai-goofish-monitor"
+    },
+    "13793fe60bd082a02ca3d741e303007867c2dbb7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "哒哒哒 - 通过 MacBook 触摸板震动提醒你该休息了的 APP，不打断心流",
+      "url": "https://www.v2ex.com/t/1225540"
+    },
+    "143721a3abfec7c0a8266e40235132c9e4d75707": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "langchain-ai/openwiki",
+      "url": "https://ossinsight.io/analyze/langchain-ai/openwiki"
+    },
+    "14ad30d4f4b74ed38a2aaed876358b82062afc2a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "Midjourney",
+      "url": "https://www.futurepedia.io/tool/midjourney"
+    },
+    "14c44eaa9230250dd0492a61ffc7b7cf78095b32": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "teamchong/pxpipe",
+      "url": "https://ossinsight.io/analyze/teamchong/pxpipe"
+    },
+    "1505cee1dc901bc92c958a19c4396ab3357947d0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "anthropics/jacobian-lens",
+      "url": "https://trendshift.io/repositories/74844"
+    },
+    "1578476054924343c30bb9dcb9ee3ac3e52de914": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 71,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "alirezarezvani/claude-skills",
+      "url": "https://github.com/alirezarezvani/claude-skills"
+    },
+    "1606cfe2c2a91a41cc45f731859c6869e9340b81": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents"
+    },
+    "162ad993c9e0723a332d8b0031b848f9ce1257b6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: orzma – a terminal emulator that renders webviews inside the terminal",
+      "url": "https://news.ycombinator.com/item?id=48809267"
+    },
+    "16d999092197707e8258733a21422907b630de9b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Web Security docs on MDN",
+      "url": "https://openwebdocs.org/content/posts/security-docs-sovereign-tech-agency"
+    },
+    "175386550d0002419b49ca07e1283ffd1939a6d3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 56,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "\"Swipe Cleaner: A Technical Deep Dive into On-Device Photo Privacy\"",
+      "url": "https://dev.to/ethanwalker89m/swipe-cleaner-a-technical-deep-dive-into-on-device-photo-privacy-dld"
+    },
+    "175f865c9fb287d0411cab8ef7f7149000951dd7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "Design",
+      "url": "https://www.futurepedia.io/ai-tools/design-generators"
+    },
+    "17c44f3e0801ee7b80a39af6b77f717c3af519ad": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Homegames. An open-source game platform I've been making for 8 years",
+      "url": "https://news.ycombinator.com/item?id=48798153"
+    },
+    "18f1ade8876acb40d1a7705ad08ed5592fc7b48f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "AnimatePhoto.io",
+      "url": "https://theresanaiforthat.com/ai/animatephoto-io"
+    },
+    "19300833a9868305618f38a6b6029f9b22fe247c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "DocsAlot",
+      "url": "https://www.producthunt.com/products/docsalot-2"
+    },
+    "19ae649eb32b87838fcf4344a5eb07ed433b4130": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "JSON Feed",
+      "url": "https://www.v2ex.com/feed/programmer.json"
+    },
+    "1a4b2df2f3d84d13c6218e6837835287afff172a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Tarot.free – Free Tarot Readings",
+      "url": "https://news.ycombinator.com/item?id=48812260"
+    },
+    "1a992f0875060019488efc3468972f271a620561": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 59,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "LoopKit/Loop",
+      "url": "https://github.com/LoopKit/Loop"
+    },
+    "1bcd90168fb83c134725a69363eedd5d500373ac": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "hasaneyldrm/exercises-dataset",
+      "url": "https://ossinsight.io/analyze/hasaneyldrm/exercises-dataset"
+    },
+    "1c774bf1805ee87c8eb9e9bda3f87faa36bcb6c5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 78,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "I didn't write my n8n node's 323 operations. I scraped the docs and generated them.",
+      "url": "https://dev.to/srcanton/i-didnt-write-my-n8n-nodes-323-operations-i-scraped-the-docs-and-generated-them-1pjn"
+    },
+    "1c77980807d94e8fcb8e4f20832b6a56b7d58124": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Schwifty – quickly find and reuse previously executed commands",
+      "url": "https://news.ycombinator.com/item?id=48811187"
+    },
+    "1e4515ebe2f8a47eb18fcf098d9c25c307f0547b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "JSON Feed",
+      "url": "https://www.v2ex.com/feed/idev.json"
+    },
+    "1ea0800b85a731738137be844ff3b2c0413b36d4": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "HarmonyOS7开发者声音-问卷调查",
+      "url": "https://qaxb95n3g50.feishu.cn/share/base/form/shrcn7XGp12Dk7rzbZvFbhpyfLc"
+    },
+    "1ed19298a3c24cce157dddebdf1593bf7c407638": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: Studying Smarter: Turn Your PDF Notes into Audio with Wonder Voice",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-studying-smarter-turn-your-pdf-notes-into-audio-with-wonder-voice-i5o"
+    },
+    "1f0a17c4bd6229c90ba23ccf4003978843287634": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[程序员] 难绷，公司内网也要做防爬虫和 WAF 了",
+      "url": "https://www.v2ex.com/t/1225617"
+    },
+    "1fe3546b73481ab8c6595ce814446cf394dd6f18": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "usestrix/strix",
+      "url": "https://ossinsight.io/analyze/usestrix/strix"
+    },
+    "2042e7406b79f892f84bd5b170093b4e6181d1a9": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# text to image",
+      "url": "https://www.futurepedia.io/ai-tools/text-to-image"
+    },
+    "21245c0723b26bef67c3942c32e004e449b0246b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "stablyai/orca",
+      "url": "https://ossinsight.io/analyze/stablyai/orca"
+    },
+    "23f3dd7486eef925f8f787a59e8269b0d44e8ffd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "CrateDB 6.4.0 发布，分布式 SQL 数据库",
+      "url": "https://www.oschina.net/news/471524/cratedb-6-4-0-released"
+    },
+    "243177a1a045dfdc63e169c75dc3b7dfb94f9a20": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "Leonxlnx/taste-skill",
+      "url": "https://trendshift.io/repositories/21681"
+    },
+    "245bba6d0743eda3afcf33e37211f61800eed3a1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Aestheticscience.net – A website for rating academic papers",
+      "url": "https://news.ycombinator.com/item?id=48810986"
+    },
+    "24c54bc14b65960fe16cb148eb49639eb33d8847": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "tty7 —— 用 Rust + gpui 写的终端",
+      "url": "https://www.v2ex.com/t/1225439"
+    },
+    "24d0380196b03699211adefe64875e09d7dcc44b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 63,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Focal Harvest – CLI research pipeline to search, scrape and notify",
+      "url": "https://news.ycombinator.com/item?id=48808111"
+    },
+    "2805776b4602516f7e26a5b7a282c84670110bee": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "iOfficeAI/OfficeCLI",
+      "url": "https://trendshift.io/repositories/24391"
+    },
+    "2848dadb7a119bb3d93b08f19a35571209ea72bd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Lago (YC S21) Is Hiring for Our GTM Team",
+      "url": "https://news.ycombinator.com/item?id=48814509"
+    },
+    "288d9b10232aba65c612009f05a5dd471e56e138": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "Webpack v5.108.4 发布，模块打包器",
+      "url": "https://www.oschina.net/news/471500/webpack-5-108-4-released"
+    },
+    "28b93ff355545980fdb4af04aefadc17aaad8ca5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "RmondJone",
+      "url": "https://www.v2ex.com/member/RmondJone"
+    },
+    "28d015091e77abfb87fc5f30e18d415e63fb095e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "JCodesMore/ai-website-cloner-template",
+      "url": "https://ossinsight.io/analyze/JCodesMore/ai-website-cloner-template"
+    },
+    "2978916de57983b529681771542dfb57e0c8427d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "Google 就 Android 反垄断 41 亿欧元罚单上诉失败，八年拉锯战终结",
+      "url": "https://www.oschina.net/news/471475"
+    },
+    "29a72ba3f882905d36df3e3a4e801c8753b09d8a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 63,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "MateClaw 1.7.0 正式版发布：从“能用”到“敢放进生产”",
+      "url": "https://www.oschina.net/news/471491/mateclaw-1-7-0-released"
+    },
+    "29f9f853eff971a396ab2901b7ce44b1206129e3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: InstantVideos.org – short documentaries in ~30 seconds",
+      "url": "https://news.ycombinator.com/item?id=48812045"
+    },
+    "2a0479f7cd67535774b86fbc3c7e60222f092885": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "asgeirtj/system_prompts_leaks",
+      "url": "https://trendshift.io/repositories/14577"
+    },
+    "2a28c559bd75870ae6d8f103d1fc56813b2b8358": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "GLM 5.2 and the coming AI margin collapse",
+      "url": "https://news.ycombinator.com/item?id=48809877"
+    },
+    "2a3cace7c425b29f52dba2a334943ecb036f1e84": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "http://nshipster.com/",
+      "url": "http://nshipster.com/"
+    },
+    "2a539bf7f08907572876385450991a5cc8c0d6ad": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Noriento – Train your sense of direction",
+      "url": "https://news.ycombinator.com/item?id=48810992"
+    },
+    "2a83b3b8a8896c2c7504990f4c1a46c804b79acc": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "Emily2040/seedance-2.0",
+      "url": "https://trendshift.io/repositories/74246"
+    },
+    "2a844ac41f18f69747c97f39c9a99c3e2f840be0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "BetaList",
+      "times_seen": 1,
+      "title": "Lotto Predictions",
+      "url": "https://betalist.com/startups/lotto-predictions"
+    },
+    "2b0dc94790edfa5b1c56e667b10c79ef255f8343": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[推广] 0.3 倍的官转 claude 支持 claude 全模型 fable-5 最后一天登不完了 有想玩的可以一起",
+      "url": "https://www.v2ex.com/t/1225614"
+    },
+    "2b6be36b008a4dae667bae809b336b046831fc3f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "MadsLorentzen/ai-job-search",
+      "url": "https://trendshift.io/repositories/43622"
+    },
+    "2c7b3111701b0646ddb76e13c56e478dfb7d8c16": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 59,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    "2d0f750143499404bf557e0312e5a79a9c9ded98": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "7 月 1 日回答",
+      "url": "https://segmentfault.com/q/1010000047939930/a-1020000047951311"
+    },
+    "2d1db68eafb8eb7884f5023b4310329016a60183": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: Reducing Digital Eye Strain with Wonder Voice Text to Speech",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-reducing-digital-eye-strain-with-wonder-voice-text-to-speech-3978"
+    },
+    "2d6676de79b18cc6c0e17adf3ed1afbe9dd9bed0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: GeoLens – a self-hosted catalog and map builder for spatial data",
+      "url": "https://news.ycombinator.com/item?id=48812113"
+    },
+    "2df8df67d9e5642c47192c2bab50bf11c9b33f93": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course"
+    },
+    "2e74d0228d63bddb2160d88b164fe5cb75af4408": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills"
+    },
+    "2e7c6174a58fe94822e3d1d2854591663c65fcac": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Compiling a Go program into a native binary for Nintendo Switch (2022)",
+      "url": "https://ebitengine.org/en/blog/native_compiling_for_nintendo_switch.html"
+    },
+    "2e8e4403b396126a4a87aebaf83a1ed7e708c7d1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://ossinsight.io/analyze/ZhuLinsen/daily_stock_analysis"
+    },
+    "2edf0f94e1856a3d78daaaf151fb10f856d21966": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "I’m building DiscountHub — a free app for finding real discounts and promo codes",
+      "url": "https://www.indiehackers.com/product/discounthub?post=4oDJvWUfMEPeRyyGmwGC"
+    },
+    "2f080d104f3bed01a4f7c173899ad222636cae22": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: 99 Business Ideas",
+      "url": "https://news.ycombinator.com/item?id=48814822"
+    },
+    "2f4fb59b5b761c5ea621de8c0f6d5c501b6e919e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: Turn Any Web Article into Audio with Wonder Voice",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-turn-any-web-article-into-audio-with-wonder-voice-3g68"
+    },
+    "3008d8a91638853552ff53fedd3f1865b8af7f45": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "GLM 5.2 and the coming AI margin collapse",
+      "url": "https://martinalderson.com/posts/the-upcoming-ai-margin-collapse-part-1-glm-5-2"
+    },
+    "3042a29fc0945a1a30511da00041b2f16f48e996": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Cindy – Managing infrastructure at breakneck speed",
+      "url": "https://news.ycombinator.com/item?id=48811623"
+    },
+    "30bc5e3646fe89263af4777feae3bbe2b65d0009": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "The (Petty) Reason We Didn't End Up Using jj",
+      "url": "https://blog.gradle.org/the-petty-reason-we-didnt-end-up-using-jj-at-gradle"
+    },
+    "319252487e9849ef0346be46fd36ac2509c47885": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 80,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "MonkeyCode: An Open-Source, Enterprise-Grade AI Development Platform",
+      "url": "https://dev.to/jaryn_123/monkeycode-an-open-source-enterprise-grade-ai-development-platform-3a9k"
+    },
+    "31b398c4d3d5cc64e060413aa6d10cf3cd2da8bc": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[程序员] 华为天才少年吐槽 DeepSeek 面试不规范，程序员的你怎么看？",
+      "url": "https://www.v2ex.com/t/1225610"
+    },
+    "33a660ec082e0f4ea83666d9912b581efebed32e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[投资] A 股抓龙",
+      "url": "https://www.v2ex.com/t/1225620"
+    },
+    "33cef784ad310f42d9f6eb393c44539be8234a8f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 50,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "microsoft/qlib",
+      "url": "https://github.com/microsoft/qlib"
+    },
+    "33d003cfd8b7cf87d834cd813e3ee720d75ddd00": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[问与答] 有什么方便的图片同步两台电脑的方法",
+      "url": "https://www.v2ex.com/t/1225618"
+    },
+    "343390c8c5e6996d3e9ef5b5e25710196ec9b3f7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Faster Builds with Elm 0.19.2",
+      "url": "https://elm-lang.org/news/faster-builds"
+    },
+    "344f04baccf44a6f28974cc9a42d318c1d231e24": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "47 comments",
+      "url": "https://www.indiehackers.com/post/services/from-20-ghostwriting-gigs-to-a-6-figure-mrr-personal-branding-agency-2uOYZhXJmo2duGIkx3zc"
+    },
+    "34cb696c480c41fb002c7469a5875c5f35fe3f4c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Stop Sending Your AI Assistant 40 Tables When It Only Needs 3",
+      "url": "https://dev.to/siddharth_pandey_27/stop-sending-your-ai-assistant-40-tables-when-it-only-needs-3-19b7"
+    },
+    "350740e7adb1deaa3d8a28f2c09466aae1b7660e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "Tarek911",
+      "url": "https://www.v2ex.com/member/Tarek911"
+    },
+    "3515cb2c97a7f082edf689b00d09783d61cc0b6a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "veotax",
+      "url": "https://www.v2ex.com/member/veotax"
+    },
+    "354e3f85fae849f01e3eb468a0c5edc3ff89a029": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Nectar, a Rust-like React that compiles to WebAssembly",
+      "url": "https://news.ycombinator.com/item?id=48805857"
+    },
+    "35768238ef06740555245233edc186a0ae5c2c8c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "comeondewei",
+      "url": "https://www.v2ex.com/member/comeondewei"
+    },
+    "379293e50af69b2cdc03a1a4572468dee4b5b6c2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 42,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "NYTimes Objective-C Style Guide",
+      "url": "https://github.com/NYTimes/objective-c-style-guide"
+    },
+    "37e00ca59b49b5e25d59fbe6d512ed23fceca34b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Odin 1.0 Announcement",
+      "url": "https://www.youtube.com/watch?v=dLPAqXi9In0"
+    },
+    "381144495f31f7c4314170bd976f7eef51aa3d7b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "英伟达双塔 AI 模型开源发布",
+      "url": "https://www.oschina.net/news/471497"
+    },
+    "3854bf35f2fc2c412a09aed1600f19b563b32b72": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "AI Agent开发工程师的路径与挑战？",
+      "url": "https://segmentfault.com/q/1010000047939328"
+    },
+    "38e2e3501ce14834541885216aa8489d88d79a70": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "facebook/astryx",
+      "url": "https://ossinsight.io/analyze/facebook/astryx"
+    },
+    "392953f81e1615d076144eb747f6bcc3849d8d60": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Kani: A Model Checker for Rust",
+      "url": "https://news.ycombinator.com/item?id=48806410"
+    },
+    "39ada50e5bab2e8498dc70113d4424d7306ec8cf": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "bradautomates/claude-video",
+      "url": "https://ossinsight.io/analyze/bradautomates/claude-video"
+    },
+    "3a2da898433cea6c636776cb635ea23a8b3c2d8c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Dedtxt is a quiet, cross-platform plain-text editor",
+      "url": "https://news.ycombinator.com/item?id=48812208"
+    },
+    "3a8802a066f25b81f0c6c822236d374c53162d9e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 26,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "What Makes a Service Provider a Trusted Professional in Uruguay",
+      "url": "https://dev.to/skhan_zai_096c246ad0b19ad/what-makes-a-service-provider-a-trusted-professional-in-uruguay-5f0e"
+    },
+    "3ad8083b06dd604054340bcda7a60bb33f93d0ba": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "dwarvesf/hidden",
+      "url": "https://github.com/dwarvesf/hidden"
+    },
+    "3afb2152658acbff7474959726b1cc7a23f3825f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Edgee Claude Code Compressor V2",
+      "url": "https://www.producthunt.com/products/edgee"
+    },
+    "3c9a55f0424d78cfd79a77fa6c9dd29388080565": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "Memcached 1.6.44 发布，高性能分布式缓存系统",
+      "url": "https://www.oschina.net/news/471534/memcached-1-6-44-released"
+    },
+    "3cadaa6d3ffddc9451e6335f0b5e143820c0dc02": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "F5 NGINX Ingress Controller 5.3.0 新增功能",
+      "url": "https://my.oschina.net/u/5246775/blog/19717391"
+    },
+    "3ce80a448fedcc686aa7c2e43055c15f0b770a05": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "makerspet/oomwoo",
+      "url": "https://ossinsight.io/analyze/makerspet/oomwoo"
+    },
+    "3d6cca8012d48f4b9841f9414a259f650f6ec837": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "icybee",
+      "url": "https://www.v2ex.com/member/icybee"
+    },
+    "3e98289ea981e417eac5ffbd9749a3631e5ca520": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "Matterhound — Get lawyer quotes free",
+      "url": "https://theresanaiforthat.com/ai/disclaimr"
+    },
+    "3e9bfcfbbc03620a6b3e04690c4b7cdaf742720b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Scribble Network",
+      "url": "https://www.producthunt.com/products/scribble-network"
+    },
+    "3f2b0fca602a83879ee7a33f5b83850b89685641": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "experientiallabs/world-model-harness",
+      "url": "https://trendshift.io/repositories/69130"
+    },
+    "3f3942637dd1a8f69cc673d41a961c280307bf7f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "AI Emaily",
+      "url": "https://www.producthunt.com/products/ai-emaily-unified-ai-inbox"
+    },
+    "3f86eb9c801fc311f150dcdfeb1e890c6ac776d7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "lanweizhujiao",
+      "url": "https://www.v2ex.com/member/lanweizhujiao"
+    },
+    "4032b7d7423502dfad3dc7248d5619e214951d9e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 42,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "How to build a faceless YouTube channel with AI in 30 days",
+      "url": "https://dev.to/already_herellc_c954583f/how-to-build-a-faceless-youtube-channel-with-ai-in-30-days-ol2"
+    },
+    "404233cd853cd0e3a52891ef7f113560a2fbaaf1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "MadsLorentzen/ai-job-search",
+      "url": "https://ossinsight.io/analyze/MadsLorentzen/ai-job-search"
+    },
+    "41109083375d6ffeeb36e3ec2d3270caf56f5114": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Postgres Is Enough",
+      "url": "https://postgresisenough.dev/"
+    },
+    "41552ff6869a0e3be1bc9ccc17ae58ca74e4293b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 65,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Claude Code for Runbook Automation: How I Turned My Dusty Wiki Pages Into Steps That Actually Run",
+      "url": "https://dev.to/nextools/claude-code-for-runbook-automation-how-i-turned-my-dusty-wiki-pages-into-steps-that-actually-run-1338"
+    },
+    "41929bd9d5fdf4b3638084380a65ffd3b9900260": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 58,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[分享创造] 几年前我开源的德扑 Solver 拿了 2.3k Star，现在我用 CUDA 将它重写，速度翻了 4 倍且完全免费",
+      "url": "https://www.v2ex.com/t/1225615"
+    },
+    "419e85934b1ad7d88942f483dc311c9a94812fd8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "A global workspace in language models",
+      "url": "https://news.ycombinator.com/item?id=48808002"
+    },
+    "4236aa51d7265ca44436e4811ed5cbcfc2fd001f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "florentino",
+      "url": "https://www.v2ex.com/member/florentino"
+    },
+    "4318449988cbeba5800758cbc8b6a85b23c05bb8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "LongCat-2.0",
+      "url": "https://www.producthunt.com/products/longcat"
+    },
+    "43ef591d2770445bee019453f46bb2f838a15513": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "namixai/signer-mcp",
+      "url": "https://trendshift.io/repositories/75425"
+    },
+    "44a5c50a1a1532d856a38a59011d6e58b80800c2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "https://developer.apple.com/wwdc/",
+      "url": "https://developer.apple.com/wwdc"
+    },
+    "44de2c24d6e6e0edd5834892ab93cbf86113988e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "Avo 4 发布，Rails 后台管理面板的 15 个月重构",
+      "url": "https://www.oschina.net/news/471488/avo-4"
+    },
+    "454036f0c0069a780670c3b837953a38db195970": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://ossinsight.io/analyze/HKUDS/Vibe-Trading"
+    },
+    "455f432376af76f158b08685b2d90bd5c7ade63a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 27,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "住久了没意思（四）：作为最「复合」的空间，客厅要为真实生活让路",
+      "url": "https://sspai.com/prime/story/how-to-design-a-rental-living-room"
+    },
+    "461b176219d10b36859b9ad34682c00e6d6cec54": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 59,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "CodeMote",
+      "url": "https://www.producthunt.com/products/codemote-remote-control-for-any-ai"
+    },
+    "465974427177bea1d87ff430a69d00ee6628fc27": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "AMD Ryzen AI Halo – $4k AI Dev Kit",
+      "url": "https://news.ycombinator.com/item?id=48805624"
+    },
+    "46bd8b0ba73c9e389f9923f7db296b4e942adca8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "فرص عمل ذهبية في المملكة العربية السعودية",
+      "url": "https://dev.to/anwar_mohammed_9923522303/frs-ml-dhhby-fy-lmmlk-lrby-lswdy-382c"
+    },
+    "46e8b2684c41de199c0d2d0b459959480690e89f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Cadence",
+      "url": "https://www.producthunt.com/products/cadence-13"
+    },
+    "47d814098e89e0c4e93105324969345deb165e76": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 57,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "How to Test an AI Receptionist for Small Business: 12 Demo Scenarios: intake workflow for missed calls",
+      "url": "https://dev.to/voicefleet/how-to-test-an-ai-receptionist-for-small-business-12-demo-scenarios-intake-workflow-for-missed-431f"
+    },
+    "487761cde9990955ecae4acdd69c24f06e52c359": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Osint tool that finds exposed files on domains",
+      "url": "https://news.ycombinator.com/item?id=48797656"
+    },
+    "48b4da451ec97ec0d6e2e1cfd5e0e2d5f3bdb673": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "stonerl/Thaw",
+      "url": "https://github.com/stonerl/Thaw"
+    },
+    "48ffbb6fcf30edfe9c24501d325cd99f715518f0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "NumPy 2.5.1 发布",
+      "url": "https://www.oschina.net/news/471487/numpy-2-5-1-released"
+    },
+    "4a4da9196588356c0790ab11d91880678cab9c5c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "Vue3项目中高德地图缩放后中心点定位不准确，以及缩放时锚点不对怎么解决？",
+      "url": "https://segmentfault.com/q/1010000047983014"
+    },
+    "4ab0f373ed6fd63a512a0e94e8912aed419e91bb": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Can you run every line of code in Super Mario Bros.?",
+      "url": "https://www.youtube.com/watch?v=o0gOALTvkcc"
+    },
+    "4c416de7542140d70cd78c190b01c0043bcf9b62": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "hugohe3/ppt-master",
+      "url": "https://ossinsight.io/analyze/hugohe3/ppt-master"
+    },
+    "4cd6ee7273d9e139138ce83ade48304aefe4dea2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "今天 10:05 回答",
+      "url": "https://segmentfault.com/q/1010000047981098/a-1020000047982658"
+    },
+    "4cf9fcdcc104d84804b44eddbedb7471c97d32e6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Nixmac",
+      "url": "https://www.producthunt.com/products/nixmac"
+    },
+    "4d5e13cbbecd21e4af14d50c89c582bd932440e2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[问与答] 技术人员都不要去碰菠菜、多层次网络营销（传销/MLM）、未经合规许可的离岸数字货币交易所项目？",
+      "url": "https://www.v2ex.com/t/1225589"
+    },
+    "4dd5ed443bd214feed6b204c015c4fec9a461126": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "M/PC – A Concatenative OS",
+      "url": "https://news.ycombinator.com/item?id=48809810"
+    },
+    "4e5adfdf9d18f65213e10e2f5f41f36af581926a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "A 2048-spin bulk acoustic wave Ising machine for number partitioning and Sudoku",
+      "url": "https://news.ycombinator.com/item?id=48782248"
+    },
+    "4ead1afbf9516bd256713117bc587e7d54aee133": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "CentryAI",
+      "url": "https://www.producthunt.com/products/centryai"
+    },
+    "4fdedc912138f2c924e396e28f4605fb927cf873": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "Zackriya-Solutions/meetily",
+      "url": "https://ossinsight.io/analyze/Zackriya-Solutions/meetily"
+    },
+    "508504d5fa550d8c47e44bafde694f00f3939e19": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "zachlatta/freeflow",
+      "url": "https://github.com/zachlatta/freeflow"
+    },
+    "50a13ad6c7716e9029917d4996e3f747e8106190": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 45,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "璀璨之星 :fire: xbatis 1.10.6 正式发版，最好用最简单最方便的 ORM !!!",
+      "url": "https://www.oschina.net/news/471515/xbatis-1-10-6-released"
+    },
+    "51325975be500a84255ea50f7de21f34300eb4e7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Jam Programming Language",
+      "url": "https://rapha.land/jam-programming-language"
+    },
+    "5181f2813383bd8748e666a40e4d9692e22831ad": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[求职] 远程办公「英语客服」24-26 届毕业生 Crypto 交易所线上工单客服",
+      "url": "https://www.v2ex.com/t/1225593"
+    },
+    "5188570f218e8668c9c18955b2c7cefd54334b99": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[iOS] ios27 beta 任意一个版本，稍微离路由器远点 wifi 就掉了，感官上稳定连接范围比之前小了 1/3 左右",
+      "url": "https://www.v2ex.com/t/1225613"
+    },
+    "51e362b02b4f2478b3ba0937f284430e5b5e4b63": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 46,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "HelloGitHub",
+      "times_seen": 1,
+      "title": "社区源码",
+      "url": "https://github.com/HelloGitHub-Team/geese"
+    },
+    "51f498a8a829e8db59a27d59dd989b53c3226042": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 59,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "openai/codex-plugin-cc",
+      "url": "https://github.com/openai/codex-plugin-cc"
+    },
+    "52ce408bc50fff334ba519779214bb920609fcd2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "BlackHole1",
+      "url": "https://www.v2ex.com/member/BlackHole1"
+    },
+    "532047ce43e55fd6a149d8dc2b5825bb4d89a252": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "ogulcancelik/herdr",
+      "url": "https://ossinsight.io/analyze/ogulcancelik/herdr"
+    },
+    "53766d135b9577a19c6815d342fb8b9e999a04cc": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "I launched a Windows utility for a problem that kept stealing 10 minutes at a time",
+      "url": "https://www.indiehackers.com/post/i-launched-a-windows-utility-for-a-problem-that-kept-stealing-10-minutes-at-a-time-69185fed08"
+    },
+    "5383025fea4e86e8c76f1427d778e84caf7753e8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "派早报：Xbox 启动史上最大的业务重组计划等",
+      "url": "https://sspai.com/post/112010"
+    },
+    "53c3b7e3209169947aeaa5af2278108b5b8b5d8b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "前 5 月机器人规上企业营收超 900 亿元",
+      "url": "https://www.oschina.net/news/471527"
+    },
+    "55c80d134bbf031ea1f1544e38abe7ca88824973": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 45,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://ossinsight.io/analyze/ChromeDevTools/chrome-devtools-mcp"
+    },
+    "55d15dadf84364e02008ae8c89ebf46dcb78c983": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# summarizer",
+      "url": "https://www.futurepedia.io/ai-tools/summarizer"
+    },
+    "56e855885c35eaef904da006d133760b1197f486": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "agentscope-ai/QwenPaw",
+      "url": "https://trendshift.io/repositories/25882"
+    },
+    "570b7cdbf1e4a31e183de10d79a5372edac9efa7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "今天 11:56 回答",
+      "url": "https://segmentfault.com/q/1010000047732766/a-1020000047983358"
+    },
+    "57725633a507e7e013f78c45c425d51d5b7a3e21": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "fmhy/edit",
+      "url": "https://trendshift.io/repositories/13658"
+    },
+    "57e30272becd685293a27b902092a6d7f81dec07": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 42,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "分布式 API 设计 下：REST",
+      "url": "https://my.oschina.net/xiandafu/blog/18612369"
+    },
+    "58de2d88b715b32e512fd11f141ae6fbb28a088b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Mozaik",
+      "url": "https://www.producthunt.com/products/mozaik-4"
+    },
+    "59b0844a4fa56fc739eec40d29980b6bf9c5eb6c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "6 月 30 日回答",
+      "url": "https://segmentfault.com/q/1010000047886413/a-1020000047943901"
+    },
+    "59d445d416aae795398470530d930a04a07ea95e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Endl",
+      "url": "https://www.producthunt.com/products/endl"
+    },
+    "5b7aaf38ea165220080a6521c4704fb216959fd7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 55,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Optimising API Development Services for Scalable Backend Systems with Node.js and AWS",
+      "url": "https://dev.to/mahir_amaan_0f5bfc60bb9b7/optimising-api-development-services-for-scalable-backend-systems-with-nodejs-and-aws-oka"
+    },
+    "5b96b94ae6163977009d99d055045c3f2946a11d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "cKnight",
+      "url": "https://www.v2ex.com/member/cKnight"
+    },
+    "5bdea23b1ef92967cfc09342041f6ec1ca272729": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "NSA and IETF: Fairness",
+      "url": "https://news.ycombinator.com/item?id=48811887"
+    },
+    "5c539dbc7ed4de1bc5f5d8475f81fecde3b4b2ca": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "iPhone",
+      "url": "https://www.v2ex.com/go/iphone"
+    },
+    "5c53e1952ea95fa6bc9408e5834b3bd1670ac932": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "使用C++做Qt，请问使用到C++的知识点是否深奥呢？",
+      "url": "https://segmentfault.com/q/1010000047979585"
+    },
+    "5cb3d89de64bf061da89c0a50f2d5ccb22d87738": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 58,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "osaurus-ai/osaurus",
+      "url": "https://github.com/osaurus-ai/osaurus"
+    },
+    "5d0a7f632520987cdb3c89750ab2e265c5029ee6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "elder-plinius/T3MP3ST",
+      "url": "https://ossinsight.io/analyze/elder-plinius/T3MP3ST"
+    },
+    "5d3cd87bfc7d09c06f8dea05a71a71cdca487424": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "Open Printer – 开源打印机，超小的！",
+      "url": "https://www.appinn.com/open-printer"
+    },
+    "5de8f37fe3a48d22c21dea719d7d0abf88c33784": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "全部主题",
+      "url": "https://www.v2ex.com/go/idev"
+    },
+    "5deb273c6f2cf53d96119a183e604b48a4184dee": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Resetting Xbox",
+      "url": "https://news.ycombinator.com/item?id=48804993"
+    },
+    "5e717bd6a919afd29629cbbac084f2b4cf269eef": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "感觉现在太依赖 AI 了，人变得很懒",
+      "url": "https://www.v2ex.com/t/1225503"
+    },
+    "5e9123a03b97a4bd0e5f1a587b38f00237011775": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "http://www.cocos2d-iphone.org/",
+      "url": "http://www.cocos2d-iphone.org/"
+    },
+    "5f503218f2d870ce3e65010c39a1965e5e339afd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "HtPM",
+      "url": "https://www.v2ex.com/member/HtPM"
+    },
+    "604681fd392c4374645313a0e2d88cb8aaaa9191": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: An interactive, interlinked city exploration project (St. Louis)",
+      "url": "https://news.ycombinator.com/item?id=48808811"
+    },
+    "619e362a29924a31ae062c740dfe90b7535f7470": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 47,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Bramble – Local-first password manager",
+      "url": "https://news.ycombinator.com/item?id=48766242"
+    },
+    "623c62e0edc4d543498d8dccebf4f2f6fbd188ca": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Januscape: Guest-to-Host Escape in KVM/x86",
+      "url": "https://github.com/V4bel/Januscape"
+    },
+    "63c924fcbaa361d0a093fa0d3eb383447696786c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 46,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: Creating Audiobook-Style Content from Your Writing with Wonder Voice",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-creating-audiobook-style-content-from-your-writing-with-wonder-voice-27d0"
+    },
+    "63ce3cc51af574a9e6357d3410bd492fb6b29e5f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[Android] 400~600 元左右能搞到什么平板，安卓 14 以上，原生带 GMS 框架，或者不折腾，一招刷上 ROM 就无瑕疵使用的？",
+      "url": "https://www.v2ex.com/t/1225591"
+    },
+    "64221ceb9f1daf5056b5fff18932f149f7272124": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "yushuxin",
+      "url": "https://www.v2ex.com/member/yushuxin"
+    },
+    "642dc55cacf0afcf4306127f4f62bc246649f409": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "索尼宣布停产光盘，GitHub 开始限量送 1000 张代码光盘",
+      "url": "https://www.appinn.com/github-code-cd-rom"
+    },
+    "65177a0cb8902d221a19e4ffdfbfaf0c01082bab": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Kadoink",
+      "url": "https://www.producthunt.com/products/say-who-say-why-kadoink-gathers-everyone"
+    },
+    "656353388f36fbd56bf33aec0448e51c3e20d5f1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "shadowyue",
+      "url": "https://www.v2ex.com/member/shadowyue"
+    },
+    "6777ceacfba3836e4071e7ca5e5956430739750a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "7 月 2 日回答",
+      "url": "https://segmentfault.com/q/1010000047927675/a-1020000047952392"
+    },
+    "67e54b175a2b9e02ff126c5891bab5142e3b4ae3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[投资] 熊来了吗",
+      "url": "https://www.v2ex.com/t/1225588"
+    },
+    "6807ae24c99ab3825bf85650df048710f92a331d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "alibaba/zvec",
+      "url": "https://github.com/alibaba/zvec"
+    },
+    "6812a0df2d66403e9cd7128de432d80dbaffdaf6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 75,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Weekly Updates: Add Mistral AI as an LLM Provider",
+      "url": "https://dev.to/nocobase/weekly-updatesadd-mistral-ai-as-an-llm-provider-496l"
+    },
+    "682bd88c350685cf473a4b7d5145e91588e7b815": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "CCleaner 之后，有人重新做了一款开源清理工具：FluentCleaner",
+      "url": "https://www.appinn.com/fluentcleaner"
+    },
+    "68b304a0c5cbb19ceee1af966ae6c3b554938916": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 53,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "MooTool 1.7.8 发布，开发者常备小工具",
+      "url": "https://www.oschina.net/news/471481"
+    },
+    "68bc22ccd03c07209601dc4743615317b0544dfe": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "baairon/torlink",
+      "url": "https://ossinsight.io/analyze/baairon/torlink"
+    },
+    "68ea8ac6b84fa380e7e57f92c188b877240ae3a6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 68,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "Immich v3 发布，开源、高性能自托管相册，GitHub 收获 105k 星",
+      "url": "https://www.appinn.com/immich"
+    },
+    "6910667e9a6c7f00e10a9b2f8b2876d3e24588ca": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "synthetic-sciences/openscience",
+      "url": "https://trendshift.io/repositories/72895"
+    },
+    "69a1324db1671443019bb62dff1a552046dbfba5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "http://code.google.com/mobile/analytics/",
+      "url": "http://code.google.com/mobile/analytics"
+    },
+    "69cf46baba07aee1a34183c8b05096a0edde9a4d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": ":fire:JPA mybatis mybatis-plus xbatis 谁更强，比一比",
+      "url": "https://www.oschina.net/news/471476"
+    },
+    "6a3ad81aafb72d34afa82dc05b48fc0eec013fff": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Ellis",
+      "url": "https://www.producthunt.com/products/ellis-your-conversations-remembered"
+    },
+    "6a92b4e193127c734625f0e4f215986ca3c456bf": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "karakeep-app/karakeep",
+      "url": "https://trendshift.io/repositories/19756"
+    },
+    "6ab230a6cc9e3063e0008ed931f9e679864802a9": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "浏览器 / 插件",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "Built a local-first privacy extension. Looking for feedback.",
+      "url": "https://www.indiehackers.com/post/built-a-local-first-privacy-extension-looking-for-feedback-dbd141b4bc"
+    },
+    "6ac88ffe8771ceaffa51c5ae9c76d22dc2c32276": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 46,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Otari: your open-source LLM control plane",
+      "url": "https://news.ycombinator.com/item?id=48810528"
+    },
+    "6aea1aa71f34751ab22374394ef0f0e464619ad2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "Google Gemini",
+      "url": "https://www.futurepedia.io/tool/google-gemini"
+    },
+    "6afd1fa2520d9b48067323c1ced09e39dd22b725": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "HubSpot AEO Sensor",
+      "url": "https://www.futurepedia.io/tool/hubspot-aeo-sensor"
+    },
+    "6b401487edf87a35ce285a9ef975dcbc9dc63f67": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+    },
+    "6b458e37311ca53389e6c380f8822fca79b09862": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "jacketma",
+      "url": "https://www.v2ex.com/member/jacketma"
+    },
+    "6bc37161eb054ddbdcd6cc325c8c5711a256a0a2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "哪些vibe coding项目适合新手且能锻炼技能？",
+      "url": "https://segmentfault.com/q/1010000047961518"
+    },
+    "6bdfb55fa8d379536867216f0e1a66c9b8ca9d28": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "Zackriya-Solutions/meetily",
+      "url": "https://trendshift.io/repositories/21958"
+    },
+    "6c41cf2605b65c0aab653443eeaf9644f04416e8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Zoho Tables",
+      "url": "https://www.producthunt.com/products/zoho-tables"
+    },
+    "6c4efb72d802597a54b2032b4ebe36e702fd4bba": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Tamamon",
+      "url": "https://www.producthunt.com/products/tamamon-a-tiny-desktop-pet-that-grows"
+    },
+    "6c881c3d9a8f4fc5112976bfdbf3db4cad935538": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "diegosouzapw/OmniRoute",
+      "url": "https://ossinsight.io/analyze/diegosouzapw/OmniRoute"
+    },
+    "6c949cdb38deb46e06cff3c490d1c5e5971cd90d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "ruvnet/RuView",
+      "url": "https://trendshift.io/repositories/22266"
+    },
+    "6d5d34089d70c8e84e93ab2b13932915bf7f45f3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Paint the Earth on a live, interactive globe (collaborative art.)",
+      "url": "https://news.ycombinator.com/item?id=48802818"
+    },
+    "6d6d05212b0b7ac2538bfa624af72fb4e23f62f4": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "发现很难高强度搬砖超过 30 分钟，是脑力不够了吗？",
+      "url": "https://www.v2ex.com/t/1225543"
+    },
+    "6dbff4a4f3cfcd8adeab3a7664bb6d5bebedaed5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 42,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: Setting Up Custom Voice Profiles in Wonder Voice for Your Brand",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-setting-up-custom-voice-profiles-in-wonder-voice-for-your-brand-1647"
+    },
+    "6e9595cd21aa23bf8262c97d6a6b7cac112e1119": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "google-antigravity/antigravity-sdk-python",
+      "url": "https://github.com/google-antigravity/antigravity-sdk-python"
+    },
+    "6e9a00bdff8c3e044bcbc504abaca2f109cc9c3b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "anthropics/financial-services",
+      "url": "https://github.com/anthropics/financial-services"
+    },
+    "6eced81f621fddd7bacbe9ad7100affba41f1737": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Badge",
+      "url": "https://www.producthunt.com/products/badge-3"
+    },
+    "6f58a8842ef7ec394f9b8afbf3568c051d940a8e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "Python循环抓图大华网络摄像机效果不佳，如何优化？",
+      "url": "https://segmentfault.com/q/1010000047959360"
+    },
+    "6fc84b86577505da05bcd1fd6ab78103cf78d28f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 76,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "How I added upstream activity signals to an OSS alternatives directory",
+      "url": "https://dev.to/morinaga/how-i-added-upstream-activity-signals-to-an-oss-alternatives-directory-2082"
+    },
+    "7016b7f8f2d4dea9373ddca08646cd15d9235242": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: Wonder Voice for Accessibility: Making Digital Content Audible for Everyone",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-wonder-voice-for-accessibility-making-digital-content-audible-for-everyone-5h2p"
+    },
+    "70c1e2f337e7eeb544119f47da0891304b82081d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "IbexAI: Skip the unicorn dream. $10K MRR solo beats $2M seed plus the stress",
+      "url": "https://www.indiehackers.com/product/ibexai?post=3Pwe5YB6TXef8zWs8oLJ"
+    },
+    "70cc2ae05379191eea32c0bd9debac14aa2d856d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "V2EX",
+      "url": "https://www.v2ex.com/"
+    },
+    "70d639788e80297f5c8c3b3a72368330bf10a5bd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Vox",
+      "url": "https://www.producthunt.com/products/vox-5"
+    },
+    "718d9057684bef4a9d74a9128cc5689f88773c53": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "中国用户特征检测",
+      "url": "https://www.v2ex.com/t/1225570"
+    },
+    "71ba9b742d50e4924f6e8d6930079641f6e218a5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Caught a .git/config crawler",
+      "url": "https://bruceediger.com/posts/git-config-spider"
+    },
+    "71f5f6404d6650fff820c60b2d1140ac1c0a80a0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "iPhone Air 当主力机用了三个多月后，我为什么还是换不掉它",
+      "url": "https://sspai.com/post/111113"
+    },
+    "727cca90d3d9d9c40c7ab29c4a8bdccd8f877e6f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "[送码] 聆听用户建议，1Capture 新增多项实用截图功能",
+      "url": "https://sspai.com/post/111645"
+    },
+    "72807d5c38bc24601868a65e23aecac3098b483c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "阿里云 ecs 卡死的原因?",
+      "url": "https://segmentfault.com/q/1010000047905872"
+    },
+    "7303317863eb0b4be4c1f0d3b8751970357ca047": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "背单词更要背释义，FenyiDic 让你记住「熟悉的陌生人」",
+      "url": "https://sspai.com/post/111632"
+    },
+    "73cce88f30d8c40a50a8ee9e5c180ce75541e2cc": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 87,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Stop Rebuilding Auth, Onboarding, and Dashboards: DesignFoundationPro",
+      "url": "https://dev.to/nerd_snipe_dev/stop-rebuilding-auth-onboarding-and-dashboards-designfoundationpro-39oj"
+    },
+    "74a6c15d6330f0ee3e79ac55afe3e9c470ca8962": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "mackkill",
+      "url": "https://www.v2ex.com/member/mackkill"
+    },
+    "74a8c5e52058f656c2037c8b7d9a276122f8a20c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "A Speed Limit for Computers",
+      "url": "https://caolan.uk/notes/2026-07-02_a_speed_limit_for_computers.cm"
+    },
+    "74e59c9377e7e8752cda4cb9be9a1ef91199a363": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "calesthio/OpenMontage",
+      "url": "https://ossinsight.io/analyze/calesthio/OpenMontage"
+    },
+    "753b63273d8be67c8fd705b889762d39bd7ead97": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 28,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "I built PartyCall after watching my family spend 3 days calling 200 relatives for a function — here's what I learned about a problem hiding",
+      "url": "https://www.indiehackers.com/post/i-built-partycall-after-watching-my-family-spend-3-days-calling-200-relatives-for-a-function-heres-what-i-learned-about-a-problem-hiding-c92ec39fd7"
+    },
+    "75ff33ba0df24ba5ca27508d3174666b7e5fe7b2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "用 Option 给 macOS 操作加点料",
+      "url": "https://sspai.com/post/73385"
+    },
+    "7625a38480440663ce9954f0167483693c59d10e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "litestartup-com/litestartup-skills",
+      "url": "https://trendshift.io/repositories/75424"
+    },
+    "7635c3792c1db778c99daa4fdc868f0126b8d02e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 54,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "github/CopilotForXcode",
+      "url": "https://github.com/github/CopilotForXcode"
+    },
+    "766a9b252396a163a24533758a177daea4323bab": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "alienator88/Pearcleaner",
+      "url": "https://github.com/alienator88/Pearcleaner"
+    },
+    "76ac69da726a946b15744a57a8163884d625a2cf": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/111999"
+    },
+    "771dcdb69cf8fb1d90c38414eaf71dc3236a64e2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "想问下，现在的AI 工具编程，对C++项目而言，提效大不大呢？",
+      "url": "https://segmentfault.com/q/1010000047981098"
+    },
+    "7895f514b3add9db137ce3118807a612b18f4905": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "OpenSSH 10.4/10.4p1 Released",
+      "url": "https://news.ycombinator.com/item?id=48811373"
+    },
+    "79119d0de24c4def1b71becb6d196a57ba7ec76f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Typeahead 2.0",
+      "url": "https://www.producthunt.com/products/typeahead"
+    },
+    "79727ca252ad3ad5e219f02a90fafd0a7e376225": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 28,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "Story Notes",
+      "url": "https://theresanaiforthat.com/ai/story-notes"
+    },
+    "79787ed045d9d97d62122433a027aef3a8742b0d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "xbtlin/ai-berkshire",
+      "url": "https://ossinsight.io/analyze/xbtlin/ai-berkshire"
+    },
+    "7a1e4f0a8ad4be4c221b92c05ae63875d028efcd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: Mastering Multi-Language TTS with Wonder Voice on iPhone",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-mastering-multi-language-tts-with-wonder-voice-on-iphone-2ia1"
+    },
+    "7ae8ed2003ecb63d1b0c622d5458e8213b74d968": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 47,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "AI UITester：AI Native 的 UI 自动化测试新范式",
+      "url": "https://my.oschina.net/u/5783135/blog/19715669"
+    },
+    "7b8ec9db384359d2cba7b046e175afd190245c29": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Dupely",
+      "url": "https://www.producthunt.com/products/dupely"
+    },
+    "7c11948dd00fcf577bebfa4d4b8f84647689c2f9": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[问与答] iPhone air 有什么坑没有，准备换手机",
+      "url": "https://www.v2ex.com/t/1225623"
+    },
+    "7c49eb2e78a3a943909ccb899a26cbaa14f16db2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "JSON Feed",
+      "url": "https://www.v2ex.com/feed/create.json"
+    },
+    "7c63755d8718e6b59844281b429847cae4fe5974": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "isjiamu/gzh-design-skill",
+      "url": "https://trendshift.io/repositories/75200"
+    },
+    "7c77d186d8c06414ea1ca596f5fc42470c28e6fa": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 79,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "How to build a faceless YouTube channel with AI in 30 days",
+      "url": "https://dev.to/already_herellc_c954583f/how-to-build-a-faceless-youtube-channel-with-ai-in-30-days-4ic9"
+    },
+    "7c8dc22ee49ef97bebf137dac29307ff708c8bf5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 26,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "派早报：阿里禁用 Claude 模型",
+      "url": "https://sspai.com/post/111973"
+    },
+    "7cad3b2e974c3493f5209f3917ef4488a13ef1a4": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "填报志愿阶段，哪些AI工具最靠谱且实时更新？",
+      "url": "https://segmentfault.com/q/1010000047939930"
+    },
+    "7cbf8367414c49fc87b7c9c5377011da002fdefa": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 43,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[分享发现] uBlockOrigin 把 DeepSeek 给当成恶意网站给屏蔽了",
+      "url": "https://www.v2ex.com/t/1225600"
+    },
+    "7e9bf2ec39d8da84c82189d78d6b91fbc50d1669": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "Emily2040/seedance-2.0",
+      "url": "https://ossinsight.io/analyze/Emily2040/seedance-2.0"
+    },
+    "7ed86fe9a0ab0fc50ba61879dc0f57dae6adea53": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 46,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "MentionDrop MCP",
+      "url": "https://www.producthunt.com/products/mentiondrop"
+    },
+    "80bdce8e44b2939c1daa52ba6b28e14e250219db": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: A Complete Guide to OCR Text-to-Speech with Wonder Voice",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-a-complete-guide-to-ocr-text-to-speech-with-wonder-voice-1ae1"
+    },
+    "80e6ed37db04776935188b23320cce17bb20f0d1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Guidance on the Assurance of Machine Learning in Autonomous Systems (AMLAS)",
+      "url": "https://dev.to/paperium/guidance-on-the-assurance-of-machine-learning-in-autonomous-systems-amlas-f9"
+    },
+    "8159a16cd840b0ccbe6fe9f4069f2e73c73b04a8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "腾讯混元 Hy3 开源发布",
+      "url": "https://www.oschina.net/news/471516"
+    },
+    "83218ddbe42e57335f1575c3c510ac0d08dd6e12": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Full Writeup of the Windows GDID",
+      "url": "https://news.ycombinator.com/item?id=48811081"
+    },
+    "8335e359d62b2c17995ac6a406b5246728adde4c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "ChatGPT",
+      "url": "https://www.futurepedia.io/tool/chatgpt"
+    },
+    "83d3f0920d09669e076a7ccc71c03682ece440dc": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "The feature you're most sure about is the one you should question first",
+      "url": "https://www.indiehackers.com/post/the-feature-youre-most-sure-about-is-the-one-you-should-question-first-706afbd105"
+    },
+    "850b88e8b03abf77881fcaba47df213466af94e1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 26,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "codex 怎么把子智能体默认也设置为 GPT5.5, 我现在默认是 GPT5.4mini ?",
+      "url": "https://segmentfault.com/q/1010000047886413"
+    },
+    "850e36228afb511d84bedb1afd659e3be01b73b7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "YC CEO says he ships 37K LoC AI code per day. A developer looked under the hood",
+      "url": "https://news.ycombinator.com/item?id=48815117"
+    },
+    "86b14d3e3c77f9ce6fe2037bc476882ae87a90b8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "AI Agents",
+      "url": "https://www.futurepedia.io/ai-tools/ai-agents"
+    },
+    "8856b59f900033672504d346c18f0caafcd31471": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[OpenAI] 有人用上。gpt-5.6 了吗？",
+      "url": "https://www.v2ex.com/t/1225604"
+    },
+    "89f812f8736088951a608148ba233e22f376b147": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "addyosmani/agent-skills",
+      "url": "https://trendshift.io/repositories/25200"
+    },
+    "8b277e9ccc76372e566b270492dd97f42ec6000e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[问与答] pc 微信这个侧栏新增的游戏中心有关闭的选项吗?看着闹心",
+      "url": "https://www.v2ex.com/t/1225587"
+    },
+    "8b4af94ff13401ced87ce4fa611a24832eeadd10": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Pruning RAG context down to what the answer actually needs",
+      "url": "https://news.ycombinator.com/item?id=48809354"
+    },
+    "8bda2d79fdddc3bb3c4cfa6008f3a81beab22181": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "56 comments",
+      "url": "https://www.indiehackers.com/post/tech/hitting-3-3k-mrr-in-two-months-while-working-a-full-time-job-eb5timbPqFlDFWZjha9i"
+    },
+    "8c9f08f5cdec0bacc01768005499035c5f4a6015": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 43,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "sindresorhus/awesome",
+      "url": "https://github.com/sindresorhus/awesome"
+    },
+    "8d072a310c8bbf4d30017026c3b9eeeb300aba6d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "Unbotify",
+      "url": "https://theresanaiforthat.com/ai/unbotify"
+    },
+    "8d3f9380499384c2c575ccc39e5c289c08253f56": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "Diolinux/PhotoGIMP",
+      "url": "https://trendshift.io/repositories/23452"
+    },
+    "8e04e46123c834a95493b5a9e5d6b4ee6dda8dfc": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Januscape: Guest-to-Host Escape in KVM/x86 [CVE-2026-53359]",
+      "url": "https://news.ycombinator.com/item?id=48807908"
+    },
+    "8e2283150e683198b172b9a282a2d2739144d6f2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "57 分钟前回答",
+      "url": "https://segmentfault.com/q/1010000047905872/a-1020000047984740"
+    },
+    "8f551728db0c437bcd80e3006a53656c509a8d8a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "写代码 15 年，没项目不用去公司也不发工资",
+      "url": "https://www.v2ex.com/t/1225572"
+    },
+    "8fb80867b8ac7999363d457af3dbc7ff31a1e3c5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "http://nshipster.cn/",
+      "url": "http://nshipster.cn/"
+    },
+    "900d837cac3a853bcf5c578fafb6f1e5bb053959": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "AnySearch",
+      "url": "https://www.producthunt.com/products/anysearch"
+    },
+    "906b0131e528f1e125f33a2b0498a7f8b8dff95e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 61,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: I Built LangGraph for Swift",
+      "url": "https://news.ycombinator.com/item?id=48805437"
+    },
+    "90dead0e2afc23b01618257102c8c53a5887ded9": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "自动给文章术语加百科链接，这个方案一分钟搞定",
+      "url": "https://sspai.com/post/111702"
+    },
+    "910086eba7a250d9a9cbe552bca1955ddc3caa53": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "TencentCloud/TencentDB-Agent-Memory",
+      "url": "https://trendshift.io/repositories/29310"
+    },
+    "911eef1dafc10f63b741a40739b1b8fe0ed8cf68": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Sunrise",
+      "url": "https://www.producthunt.com/products/sunrise-5"
+    },
+    "9129badf3db5df85c3b10fe35530f50dcc053e2d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "soycaporal/ternlight",
+      "url": "https://trendshift.io/repositories/75179"
+    },
+    "91354452632d9267f9f513acbe56213f26a9cd22": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 27,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "少数派",
+      "times_seen": 1,
+      "title": "新手日记的「为什么」与「写什么」",
+      "url": "https://sspai.com/post/111655"
+    },
+    "918d660e512901fafd023e92cfe770a4232c3822": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "apple/containerization",
+      "url": "https://github.com/apple/containerization"
+    },
+    "9197c7e70fa20f7369ac6f2c21396bee7204ee35": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "ChecklistFox",
+      "url": "https://www.producthunt.com/products/checklistfox"
+    },
+    "91a17f338136253dde61bfc6d1162bd2dc47a540": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Linux on the Atari Jaguar",
+      "url": "https://news.ycombinator.com/item?id=48808663"
+    },
+    "91d57da3ecc78523cf196792ef7b707404de3e12": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 45,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Hot Cache: A P0 Lever for KMM Enhancement in Hermes-Memory-Installer",
+      "url": "https://dev.to/mage0535/hot-cache-a-p0-lever-for-kmm-enhancement-in-hermes-memory-installer-16nk"
+    },
+    "92e2418952b4dd967f95764f32639301582b0a2b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "1723",
+      "url": "https://www.v2ex.com/go/create?p=1723"
+    },
+    "93cad3210c0453684c0d13f211ca092ddcc41222": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "17 comments",
+      "url": "https://www.indiehackers.com/post/tech/hitting-125k-mrr-as-a-solo-founder-by-doubling-down-on-the-right-segment-c4o2Tfs6mjdpip5yZhaO"
+    },
+    "946976fc362b42a3e51879461434f9c1c56ac15a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[行程控] 想买个真皮背包通勤用，有推荐的吗",
+      "url": "https://www.v2ex.com/t/1225595"
+    },
+    "94d4cca99db26c58c7ae512be09006363447d788": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 28,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Blockchain vs Traditional Mobile Apps: Which One Should You Build?",
+      "url": "https://dev.to/anna_medley_8d99d5e4ef102/blockchain-vs-traditional-mobile-apps-which-one-should-you-build-29f5"
+    },
+    "951b9e4af3df90cec29b70e897b283689a42b804": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "Meev",
+      "url": "https://theresanaiforthat.com/ai/meev"
+    },
+    "9572039e8222979f3260641f22f3881c6448bfa1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "xylophone21",
+      "url": "https://www.v2ex.com/member/xylophone21"
+    },
+    "961f27f74d7ffbd7cc0560a40ba031ee7dadbda6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: How Content Creators Use Wonder Voice for Audio Proofreading",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-how-content-creators-use-wonder-voice-for-audio-proofreading-4kjm"
+    },
+    "96a037e9df2fb42d0ca5d244514d8ba9ff30fd9b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "CircleChat",
+      "url": "https://www.producthunt.com/products/circlechat"
+    },
+    "97adf97e438a1e876591771475b50006a203ce2b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Fast, native Mac file manager (filters, fuzzy find, 9 MB, no Electron)",
+      "url": "https://news.ycombinator.com/item?id=48814952"
+    },
+    "97c89511342d80fd64e9a2e936976ea00dea6898": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "AT&T's very rare Security-Plus Telephone",
+      "url": "https://www.electrospaces.net/2025/10/an-interesting-advertisement-for-stu.html"
+    },
+    "97f58a3c2009f535246c83757c2e6b72c006e9da": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Mr. Baby Paint & accidentally discovering a new cellular automata",
+      "url": "https://tekstien-marginaalien-keskus.aalto.fi/residenssi/heikki/blog/004-december-2"
+    },
+    "984f2b1b255a88e56f815223b5692d61bef058b2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "fin: a Jellyfin & Subsonic client for the terminal",
+      "url": "https://tangled.org/tsiry-sandratraina.com/fin"
+    },
+    "990706fad8702976460e07374140eba0769f8d74": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "Clone The App: The 6-step pushscroll app playbook: from an idea to $1M",
+      "url": "https://www.indiehackers.com/product/clone-the-app?post=0xHK6sH7g5bt09tt1Osz"
+    },
+    "9939ca795a85d5192519abd07dbef500ec986685": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[职场话题] 现在这个时间点，大家老家的父母家人是否有工作干呢",
+      "url": "https://www.v2ex.com/t/1225612"
+    },
+    "9a339d43f049e5411c915fa41b86a77140ef1cfa": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 49,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "LuisCore — inference-scale runtime substrate for multi-step inference",
+      "url": "https://dev.to/luisprimecore/luiscore-inference-scale-runtime-substrate-for-multi-step-inference-5496"
+    },
+    "9a55afb4e110a3e1c931c9d50c49486318d16d02": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "PREEMPT_NONE Is Dead; Your Postgres Probably Doesn’t Care",
+      "url": "https://thebuild.com/blog/preempt_none-is-dead-your-postgres-probably-doesnt-care"
+    },
+    "9ac84bcdb70a183ef669481b048d2a075d96759d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "Hitting $29k MRR by building an audience first Ryan Robinson hit $2k MRR within a week. Now, he's at $29k MRR. Here's the story.",
+      "url": "https://www.indiehackers.com/post/tech/hitting-29k-mrr-by-building-an-audience-first-KxUy5Zjfn1hJTTGYrl47"
+    },
+    "9b4377090580d526a69bc1aa1dd849fbf47609ef": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "Grok",
+      "url": "https://www.futurepedia.io/tool/grok"
+    },
+    "9ca92b27b401d430cea599506b57c36e3f4b70e9": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books"
+    },
+    "9e05d71d4417de894501ab74f8388d582a15c2cc": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Small AI Models Gain Traction In places with unreliable networks",
+      "url": "https://news.ycombinator.com/item?id=48812055"
+    },
+    "9e9493c99fcdbbb64b90faff80858cf692dd3992": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "palemoky",
+      "url": "https://www.v2ex.com/member/palemoky"
+    },
+    "9f7a2bdb75d5c528c1684ba78dadc5ac5dc3ece8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "DBeaver 26.1.2 发布",
+      "url": "https://www.oschina.net/news/471492/dbeaver-26-1-2-released"
+    },
+    "a050e8613b934ad106d4e0ee82cdd30a10cc1c0d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "Calibre 9.11 发布，功能强大的开源电子书工具",
+      "url": "https://www.oschina.net/news/471496/calibre-9-11-released"
+    },
+    "a0d16d00676720289e081812c4a408f1efcac01c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "CoMaps – FOSS Offline Maps",
+      "url": "https://news.ycombinator.com/item?id=48808928"
+    },
+    "a0e5c05acf9d5146b601335d44e9a77f344736a0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "amybiubiu",
+      "url": "https://www.v2ex.com/member/amybiubiu"
+    },
+    "a1751d05fae907328d14468a7d36065d15cf5bce": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Scan your AI agents for dangerous capabilities",
+      "url": "https://news.ycombinator.com/item?id=48804182"
+    },
+    "a24f6ab714b79913621f4c156f7e4479c5877ffd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "langchain-ai/openwiki",
+      "url": "https://trendshift.io/repositories/70339"
+    },
+    "a2b199ecfa66e307f897f99ed242023551688175": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "قوانين الهجرة الجديدة في أوروبا: ماذا ينتظر المغتربون؟",
+      "url": "https://dev.to/anwar_mohammed_9923522303/qwnyn-lhjr-ljdyd-fy-wrwb-mdh-yntzr-lmgtrbwn-4nm0"
+    },
+    "a2ff77d031a7f54508b64c805797d37e8b3aed7a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# marketing",
+      "url": "https://www.futurepedia.io/ai-tools/marketing"
+    },
+    "a3121489310a12bcca8d372b9b1c529113a79b07": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "EndBASIC 0.14: Are we multimedia yet?",
+      "url": "https://news.ycombinator.com/item?id=48786970"
+    },
+    "a5023bdce57f0d60023e64c16fdda2980304494d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 50,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Disclosure Lookup – a Caido plugin that finds where to report a vuln",
+      "url": "https://news.ycombinator.com/item?id=48813542"
+    },
+    "a506a5ceb1e7e259a00d6420353eec4094ef41b5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "7 月 3 日回答",
+      "url": "https://segmentfault.com/q/1010000047961744/a-1020000047962381"
+    },
+    "a699cca176201a64275ed75c357bbe7dd30706b5": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 55,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "asgeirtj/system_prompts_leaks",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks"
+    },
+    "a705e59672ee5164bd7a0bc59dec99bc5690532c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Ogment AI",
+      "url": "https://www.producthunt.com/products/ogment-mcp-builder"
+    },
+    "a786cee80ca0251996d9d01b0256e08c05c01f37": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "Smore",
+      "url": "http://www.smore.com/"
+    },
+    "a90888e32d7ae387562aaaf1ab26da7660695228": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "alibaba/page-agent",
+      "url": "https://ossinsight.io/analyze/alibaba/page-agent"
+    },
+    "a987c680fe4e0268826e0ed5544d8f9f7f5c252d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "bradautomates/claude-video",
+      "url": "https://trendshift.io/repositories/30967"
+    },
+    "a9f6bf5c1febe411f9e08e3c36154cfe116e0f0e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Inkfield",
+      "url": "https://news.ycombinator.com/item?id=48778243"
+    },
+    "aa1cada7ff301514c84cca3e00281e7deaacdbbe": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "Lisa9527",
+      "url": "https://www.v2ex.com/member/Lisa9527"
+    },
+    "aa5c997a4e1824ad2e220e9c0ebbba41304724eb": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Rotman Lens",
+      "url": "https://news.ycombinator.com/item?id=48747889"
+    },
+    "aac1c9488d17d8dd02710f239adc81fc324f8c8a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 45,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "bradautomates/claude-video",
+      "url": "https://github.com/bradautomates/claude-video"
+    },
+    "aae49e30cbbe1cd6ba641e2af284b772b4476525": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[职场话题] 搞了一个 AI 模拟面试，提升自己找工作面试能力，根据简历自动追问和生成面试报告",
+      "url": "https://www.v2ex.com/t/1225603"
+    },
+    "ac25d27e762839422b21cc5cd956609cd4bd31c3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "hfxsm",
+      "url": "https://www.v2ex.com/member/hfxsm"
+    },
+    "ac27afbc606963fbf9c29abf0f8023db97a8da72": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: A free, GPU-accelerated Texas Hold'em GTO solver in C++/CUDA",
+      "url": "https://news.ycombinator.com/item?id=48814855"
+    },
+    "acaf17a0d558f0cfaef9a9686513380d4ad4cf70": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 45,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "WorkBuddy",
+      "url": "https://www.producthunt.com/products/workbuddy-2"
+    },
+    "ada9c6cad6fa07476ff137040063abc58b0f29f7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "Productivity",
+      "url": "https://www.futurepedia.io/ai-tools/productivity"
+    },
+    "ae4f945f62c07745f6752adbbba2d269840a5a31": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "http://cocoawithlove.com/",
+      "url": "http://cocoawithlove.com/"
+    },
+    "ae6967854f126e16d7b8260ccd6f68ef4640813b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "今天 15:32 回答",
+      "url": "https://segmentfault.com/q/1010000047983014/a-1020000047984465"
+    },
+    "b20c819ba12ffb9571171a81bdca7f99feccbe41": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 26,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "86 comments",
+      "url": "https://www.indiehackers.com/post/tech/turning-a-developer-tool-into-a-50k-mrr-lifestyle-business-9GL6b2gcc31LXjx7g3yC"
+    },
+    "b2e804999ac750dd54f063e7ef595603e3eac698": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 48,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "FastDFS V6.16 发布，支持部署多个 storage 实例",
+      "url": "https://www.oschina.net/news/471485"
+    },
+    "b3a5f02cf741d6d10e159da874b1aa6431960bfc": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "OpenSSH 10.4",
+      "url": "https://www.openssh.org/releasenotes.html"
+    },
+    "b43acd6cde8fadd8d243c3e22c62502a0e5cf962": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Konform Browser 140.12.0-103",
+      "url": "https://codeberg.org/konform-browser/source/releases/tag/140.12.0.103"
+    },
+    "b44cca491c140dcc2c5ea24231c0b3c4c7cb71db": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Free keyword search volume data",
+      "url": "https://news.ycombinator.com/item?id=48810904"
+    },
+    "b483145ca26f4d2308a5078907d3ec1d13d4f86e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Ternlight – 7 MB embedding model that runs in browser (WASM)",
+      "url": "https://news.ycombinator.com/item?id=48811644"
+    },
+    "b55ab1a6d6d18e1f1120a840106ffb42910b0cb3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 61,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Tutorial: Use Wonder Voice for Hands-Free Document Review at Work",
+      "url": "https://dev.to/support_763dd4352904db708/tutorial-use-wonder-voice-for-hands-free-document-review-at-work-1afa"
+    },
+    "b564d0c04517ff6da4bcb38fcf61a9cd5f9f8923": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 42,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "MKVToolNix v100.0 发布，MKV 视频编辑工具",
+      "url": "https://www.oschina.net/news/471514/mkvtoolnix-100-0-released"
+    },
+    "b5efcbb938a5d98923204b926a4e8c36dbb6e314": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "k1tbyte/Wand-Enhancer",
+      "url": "https://ossinsight.io/analyze/k1tbyte/Wand-Enhancer"
+    },
+    "b6681c782196643a9f0e130c1020c580d2f5dbc8": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 51,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "Fastify v5.10.0 发布，极速 Node.js Web 框架",
+      "url": "https://www.oschina.net/news/471530/fastify-5-10-0-released"
+    },
+    "b7d2efeaa9fa2d87d7f21777756e4cecc85ab75a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Pennen",
+      "url": "https://www.producthunt.com/products/pennen"
+    },
+    "b7e1e5480c7b7eaccaa7b8d61d5572d1e2763fd3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": ":fire::fire::fire:MDP 主数据平台 1.4.0 版本发布，开放平台安全加密体系全面重构升级",
+      "url": "https://www.oschina.net/news/471518"
+    },
+    "b864435be45ae76bbe17ecc28b36e8dca3b74e14": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Pulpie – Models for Cleaning the Web",
+      "url": "https://news.ycombinator.com/item?id=48806575"
+    },
+    "b86a1dfe4debaa524091e4a1503ce889910953d7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Hacking the Kyocera KY-42C",
+      "url": "https://shomy.is-a.dev/blog/article/unlocking-kyocera-ky42c"
+    },
+    "b89235bb61e82e8feadfb729c1b072c050459ee4": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "DeusData/codebase-memory-mcp",
+      "url": "https://ossinsight.io/analyze/DeusData/codebase-memory-mcp"
+    },
+    "b8ba72ac630b593eb4be918b69dc61659e53b4bb": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 54,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "JerryZLiu/Dayflow",
+      "url": "https://github.com/JerryZLiu/Dayflow"
+    },
+    "b9822e0cd480f99ff860d56f0ef263b3aeff3ebd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[推广] fcodex 小站开业，评论送 5 额度",
+      "url": "https://www.v2ex.com/t/1225627"
+    },
+    "b98a21ba081193d1b4a0a1753c2cc23e8d5b7753": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "sindresorhus/awesome",
+      "url": "https://trendshift.io/repositories/4018"
+    },
+    "ba82d48413fbe6c6b3878c09ac82d9271c4860b3": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "TryCase",
+      "url": "https://www.producthunt.com/products/trycase"
+    },
+    "bafe1fe9fc111b0c7d490a4b87a1849503b6c17d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "7 月 3 日回答",
+      "url": "https://segmentfault.com/q/1010000047959360/a-1020000047961649"
+    },
+    "bb84c979934678646bf7ebcac34a32069523a699": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "I built a SaaS that got 0 paying customers at launch. Distribution was the real problem all along.",
+      "url": "https://www.indiehackers.com/post/i-built-a-saas-that-got-0-paying-customers-at-launch-distribution-was-the-real-problem-all-along-4b4ff41e74"
+    },
+    "bb8d23d3ba8f35a73e626a2743fadf7298e48823": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "The Art of Computer Programming by Donald E. Knuth",
+      "url": "https://news.ycombinator.com/item?id=48813929"
+    },
+    "bba17c811349952e8f266a1f58276a88a325ccde": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "如何从数学层面量化AI Agent运行时的“安全余量”与“内部消耗”？",
+      "url": "https://segmentfault.com/q/1010000047966207"
+    },
+    "bbc80db60dc9c55eb68f9e51fafe04f3b6aed07e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "发现频道：最近10日的热门排行榜[2026年第27期]",
+      "url": "https://www.appinn.com/faxian-top10-2627"
+    },
+    "bcd77c79247437f6f101fc624dffba69530f2c67": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "Anthropic 每招一个人，就要为算力多支付 200 万美元",
+      "url": "https://www.oschina.net/news/471517/ai-spend-breakeven-2029"
+    },
+    "bd964d95dd4f606a6d1ba398b01b23f0ea46a711": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Why false sharing alignment should be 128 bytes on x64",
+      "url": "https://monoid.github.io/posts/false-sharing-alignment"
+    },
+    "be0b681d6ccc0fc868e240f7a696505f2939a270": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 68,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Unlocking the Power of Open-Weight LLMs: A Developer's Guide to API Integration",
+      "url": "https://dev.to/sbt112321321/unlocking-the-power-of-open-weight-llms-a-developers-guide-to-api-integration-398c"
+    },
+    "bee5525343c30d9c2ebb00c69f556f399d8eb129": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "karpathy/nanoGPT",
+      "url": "https://github.com/karpathy/nanoGPT"
+    },
+    "bf72e9069c6e856ee5a175694c45fba6447052c4": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Social Fetch - Social Media API",
+      "url": "https://www.producthunt.com/products/social-fetch"
+    },
+    "c09b42577bc594dd2751c4dc854131b02a3e1b84": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Stanley Studio",
+      "url": "https://www.producthunt.com/products/stanley-studio"
+    },
+    "c109f466920cc6ac319f7648047f0d44c65e3230": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "saranz",
+      "url": "https://www.v2ex.com/member/saranz"
+    },
+    "c1394c4a8b4e5b72eeeb5b4922882049ffeda949": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 43,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "ThingsPanel 物联网平台 v1.2.4 发布：看板自适应体验升级",
+      "url": "https://www.oschina.net/news/471498/thingspanel-1-2-4-released"
+    },
+    "c17c91f2040d4c28f1380636ab16833fcb364332": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "SHOOT",
+      "url": "https://www.v2ex.com/member/SHOOT"
+    },
+    "c2e220becce9c50fad0f2c4c94234cd6e2c49564": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "iPad",
+      "url": "https://www.v2ex.com/go/ipad"
+    },
+    "c305ddadce620eae18dcaba394bf4baad06e9c2c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 31,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[Claude] 你第一次叫停后,我又去敲了一条命令——错上加错, Fable 5 还是太权威了",
+      "url": "https://www.v2ex.com/t/1225609"
+    },
+    "c34a17732c78b9504a3e85efbcff7a52f019182a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 25,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "足球比赛分析系统：多智能体架构下如何提升预测精度与代码质量？",
+      "url": "https://segmentfault.com/q/1010000047927675"
+    },
+    "c37a1e89ed44ece79175e0dc2a86781b1c05aae1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Nimbus - open-source AI agent that operates your AWS and GCP",
+      "url": "https://news.ycombinator.com/item?id=48811086"
+    },
+    "c39cb456fbfe569474e31094907a7e6d4b39b9b2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 45,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "Qoder 集成 STAROps，重塑 “编码 - 发布 - 诊断 - 修复” DevOps 闭环",
+      "url": "https://my.oschina.net/u/3874284/blog/19715962"
+    },
+    "c3c9c8948af4e46397d7ae4df7a854742e2a4d82": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[全球工单系统] mac 版钉钉怎么调整字体大小？ mac 版本钉钉如何在群聊中添加联系人？",
+      "url": "https://www.v2ex.com/t/1225592"
+    },
+    "c4214c15965c99dc4aa05d8a2bc9a14fd92d20d0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "从拖拽到 JOIN：CodeForge 26.4.0 把 SQL 查询变成搭积木",
+      "url": "https://www.oschina.net/news/471519/codeforge-26-4-0-released"
+    },
+    "c4614372ea651c603102c8eb19cff1dcb8e8b322": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "OpenWrt One – Open Hardware Router",
+      "url": "https://news.ycombinator.com/item?id=48808482"
+    },
+    "c4a9d0ae756d04efa691a7ae2f07971679f423aa": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "HAMi 晋升 CNCF 孵化项目",
+      "url": "https://www.oschina.net/news/471486"
+    },
+    "c527386c3e4e672732682525640b5ac56cb54092": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 57,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "gastownhall/gastown",
+      "url": "https://github.com/gastownhall/gastown"
+    },
+    "c5f0308ae68363cd8ce915877e3f0bc181b97e17": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "How to sequence your own DNA at home",
+      "url": "https://news.ycombinator.com/item?id=48812156"
+    },
+    "c68ffc6e46417f8d1c49639ec608042fca1ff453": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "微软承认：Windows 11 这个 Bug，最高能吃掉 500GB 硬盘空间｜请检查你是否受到影响",
+      "url": "https://www.appinn.com/windows-11-500gb-storage-bug"
+    },
+    "c693cfb4aca70cacf136ae59d75873f2134f89cb": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 57,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "uniTerm v1.3 重磅发布：超轻量全能型终端，20+ 远程协议，内置 AI Agent",
+      "url": "https://www.oschina.net/news/471478"
+    },
+    "c6cc043ec763d2454c3849a3caab5055e22b5e5e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "inza9hi",
+      "url": "https://www.v2ex.com/member/inza9hi"
+    },
+    "c7f5f8b633b16a6d1183a5025b81cf5351fed0b2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "Eliminating Go bound checks with unsafe",
+      "url": "https://blog.andr2i.com/posts/2026-07-06-eliminating-go-bound-checks-with-unsafe"
+    },
+    "c7f7e9fbc46c75ca057953aacad50570fd7f3037": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 50,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "hesreallyhim/awesome-claude-code",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code"
+    },
+    "c8114d11bd7ea034b98c6ed3a6b48185401bc198": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 59,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "TelegramMessenger/Telegram-iOS",
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS"
+    },
+    "c90bad594220a9df9a131cc1d880c369739a1ad6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "Polo shirts are tricky—too baggy and you look like you're going to a golf tournament, too tight and it's awkward",
+      "url": "https://www.indiehackers.com/post/polo-shirts-are-tricky-too-baggy-and-you-look-like-youre-going-to-a-golf-tournament-too-tight-and-it-s-awkward-052cadea0c"
+    },
+    "c9adf7e1eec2dd537b21ce6583c87baa5f46ed26": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# SEO",
+      "url": "https://www.futurepedia.io/ai-tools/seo"
+    },
+    "c9d1d09cb790891eed07114025f75cf947f66f60": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "browser-use/video-use",
+      "url": "https://ossinsight.io/analyze/browser-use/video-use"
+    },
+    "c9f88a39b6e379117a183508d08586189d47c292": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "Perplexity",
+      "url": "https://www.futurepedia.io/tool/perplexity-ai"
+    },
+    "cc1e28286b2ed36f7ee9c239ff8c25530280d21c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "permissionlesstech/bitchat",
+      "url": "https://github.com/permissionlesstech/bitchat"
+    },
+    "ccbdb7aab7b0a80377b60a87f637e6c9cb3ac6c6": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Octolens",
+      "url": "https://www.producthunt.com/products/octolens-ai"
+    },
+    "ccc439177718eb974d6ddef2a96b7204c49d46e1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "apple/container",
+      "url": "https://github.com/apple/container"
+    },
+    "cd278f213348bfda94a01bfe6b73e446f713d2a2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "cirrus",
+      "url": "https://www.v2ex.com/member/cirrus"
+    },
+    "cd36d2e0f395bc3a3c6304f0c6147d267cda8e54": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 46,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: LLM Thought Visualization",
+      "url": "https://news.ycombinator.com/item?id=48811892"
+    },
+    "cda2894ba923ac25ef38ae91b6742bd9af8f3f21": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "今天 10:10 回答",
+      "url": "https://segmentfault.com/q/1010000047961518/a-1020000047982685"
+    },
+    "cdc9b9f05c72a1c8071abb4c5f82f3fd9e7eb829": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 51,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "karakeep-app/karakeep",
+      "url": "https://github.com/karakeep-app/karakeep"
+    },
+    "ce1c3f728be992dc2201853bfee03cee3ae50463": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 57,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": ":fire: ReActAgent 使用指南：构建会思考、能行动的 AI Agent",
+      "url": "https://www.oschina.net/news/471482"
+    },
+    "ce36a404e11aa189a6fe83aa9eb0a2ac66aacac1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 30,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "A Rust-to-Lean verification pipeline with AI provers: An experience report",
+      "url": "https://arxiv.org/html/2605.30106"
+    },
+    "ce40fa703aab6ec0be8e54bdb1808a674a105048": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "Google Objective-C Style Guide",
+      "url": "http://google-styleguide.googlecode.com/svn/trunk/objcguide.xml"
+    },
+    "cfd3e0909af817204ea3cf6a5c650e837a9992c1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Capsule – E2E encrypted file sharing",
+      "url": "https://news.ycombinator.com/item?id=48812068"
+    },
+    "d053e2e78297dc08362063610af460d2687b3948": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "TIOBE 7 月榜单：Rust 首次跻身 Top10",
+      "url": "https://www.oschina.net/news/471533/tiobe-index-202607"
+    },
+    "d17242a91b3a48570672035d1c238eb140b66f11": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "OfficeCLI: Office suite for AI agents to read and edit Microsoft Office files",
+      "url": "https://news.ycombinator.com/item?id=48807225"
+    },
+    "d1aa340a643527c9458f562f06b6497685c99bdd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    "d24d5b1b12df2799599bd4b28a7b5ebc0260d28a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 53,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "cheahjs/free-llm-api-resources",
+      "url": "https://github.com/cheahjs/free-llm-api-resources"
+    },
+    "d2508e8f26fa9c9bc9bf67b8ad43a30de312425e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "PhoneDeck",
+      "url": "https://www.producthunt.com/products/phonedeck"
+    },
+    "d25a7464da2c0ba355df01f41e9042fd295aacf2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Indie Hackers",
+      "times_seen": 1,
+      "title": "58 comments",
+      "url": "https://www.indiehackers.com/post/tech/building-a-passion-project-to-1k-users-after-a-120k-exit-Oyrodd8Oz1Dh4tatRo2U"
+    },
+    "d358c8e064c5a41a5f5b81bf77546341f1c6ce3f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "There's An AI For That",
+      "times_seen": 1,
+      "title": "Monkey Eating Mango",
+      "url": "https://theresanaiforthat.com/ai/monkey-eating-mango"
+    },
+    "d3634386b48e4a67b74ee74cd82aed02f44cb750": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 64,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[分享创造] 做了一个在线 PDF 翻译工具，起因是本地部署各种方案真的太折腾了",
+      "url": "https://www.v2ex.com/t/1225590"
+    },
+    "d42a8ee3748037990c4a85913d80e54084d4df0c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 41,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "IntelliJ IDEA 2026.1.4 发布",
+      "url": "https://www.oschina.net/news/471489/intellij-idea-2026-1-4"
+    },
+    "d49c2dccacf328a86bd2d41016e013947dab745a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 50,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": ":fire: 用 ChatModel 构建 LLM 驱动的 Java 应用",
+      "url": "https://www.oschina.net/news/471477"
+    },
+    "d4ad15d38bbc448f58c0bb220f96d533ba9115e2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "kyutai-labs/pocket-tts",
+      "url": "https://trendshift.io/repositories/18805"
+    },
+    "d506eee9db5b46003f89815b5cdc61e2d234cdd2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[程序员] \"是的，之前 git checkout -- src/types.rs Cargo.toml 把你的工作区改动回退了，这些没有 commit 过， git 恢复不了。抱歉。\"",
+      "url": "https://www.v2ex.com/t/1225601"
+    },
+    "d579e28d69c437f583e0f4f44197db29f27d45a9": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "CSDI峰会开启：Agentic AI 落地应用的黄金期，智能系统重塑生产力",
+      "url": "https://www.oschina.net/news/471531"
+    },
+    "d590d3a7bc7d58293e07786cd4fceebe59b4e4db": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 66,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "开源 Kiwi v1.1.0：基于 Operaton 的 BPMN 工作流平台，插件化组件 + 模板市场 + 支付演示",
+      "url": "https://www.oschina.net/news/471511/kiwi-1-1-0-released"
+    },
+    "d7eaf7c180c92bcbb50236afa969edf664a6753d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "Z4nzu/hackingtool",
+      "url": "https://github.com/Z4nzu/hackingtool"
+    },
+    "d86cfd3b766612e89d64040267b0abdd3a2b6062": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "AI Image Tools",
+      "url": "https://www.futurepedia.io/ai-tools/image"
+    },
+    "d9030d1438746d372cd7f6d34ccb04735f3484a1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "http://cocoadevcentral.com/",
+      "url": "http://cocoadevcentral.com/"
+    },
+    "d910ad4e94232c3b90509bb3637e5987413573de": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "MaximeRivest/riddle",
+      "url": "https://trendshift.io/repositories/74094"
+    },
+    "d9ff71c765ef36bb7344443777339a47c59ef730": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: Autoops – Multi-region data and service mesh operated by a Makefile",
+      "url": "https://news.ycombinator.com/item?id=48811047"
+    },
+    "daf6b8cecf9c67d33e179ce686fa4edf26845be7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "将 PDF 变成打印件：虚假扫描｜make-look-scanned",
+      "url": "https://www.appinn.com/make-look-scanned"
+    },
+    "db7f2a00994c219c3fbd4b2bb3b2f030d4593bd4": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# image editing",
+      "url": "https://www.futurepedia.io/ai-tools/image-editing"
+    },
+    "dbbfeba9b903cc167861a3126e3d7084e5e17771": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 68,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Your AI Agent Is Only as Reliable as Your Observability Layer",
+      "url": "https://dev.to/abdul___rehman/your-ai-agent-is-only-as-reliable-as-your-observability-layer-2kgj"
+    },
+    "dc5379950271bb42cbaa28c44c4b1e9e264cf693": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "Charles Web Debugging Proxy",
+      "url": "http://www.charlesproxy.com/"
+    },
+    "dd0afb433de1cdb90b19459d5f57bf3840e34622": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 66,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Building a Privacy-First URL Shortener on Blockchain",
+      "url": "https://dev.to/wes_parsons_57932a30dc1f3/building-a-privacy-first-url-shortener-on-blockchain-37jg"
+    },
+    "ddc7ce6a172036120ddf6b2dcdd6d6a5c29d84ad": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "kaqiuqiu",
+      "url": "https://www.v2ex.com/member/kaqiuqiu"
+    },
+    "de189e86f64059564b6db04fb99a965265a4dd92": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "lzoje",
+      "url": "https://www.v2ex.com/member/lzoje"
+    },
+    "de2a117c79f913c74daeac71e105372024b69166": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis"
+    },
+    "de7af40a60b1f1d999db1628be79cd0d062a351f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 54,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "ogulcancelik/herdr",
+      "url": "https://github.com/ogulcancelik/herdr"
+    },
+    "de89f1420e7a9032f928a0aaea578bd4d683dd16": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 39,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "效率工具",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[问与答] AI 干活的时候，我们能干什么",
+      "url": "https://www.v2ex.com/t/1225619"
+    },
+    "deddf4f6e6cf25118019bfe1660e462335479e69": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "请问下有没有人一起合租阿里百炼 coding plan pro",
+      "url": "https://www.v2ex.com/t/1225470"
+    },
+    "e10f2fd36efb287fb256b625dbf49c272d8e3b00": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "jamiepine/voicebox",
+      "url": "https://ossinsight.io/analyze/jamiepine/voicebox"
+    },
+    "e275670fedc2ba80e014627e8dd241f3cdf98956": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[iPhone] iphone16 用安卓线 Type-c 充电,对电池有影响吗",
+      "url": "https://www.v2ex.com/t/1225606"
+    },
+    "e331123fcba6ff57f6fd06f0d4beacca9fbb8a86": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 43,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    "e3c5c7e24d9a27b945b4ccd91cde212df3e386eb": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "kitlangton/Hex",
+      "url": "https://github.com/kitlangton/Hex"
+    },
+    "e407b67534cedb72a4c598658104b271d8e36d37": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "BetaList",
+      "times_seen": 1,
+      "title": "Cahoot",
+      "url": "https://betalist.com/startups/cahoot"
+    },
+    "e46d9af29d8eee939a129bc7ea0d2d6086a2e2d1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# ai chatbots",
+      "url": "https://www.futurepedia.io/ai-tools/chatbots"
+    },
+    "e476b3a735b1852826c2832283a3392b1a376a2c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Fable turned reMarkable into Tom Riddle's diary from Harry Potter",
+      "url": "https://news.ycombinator.com/item?id=48811591"
+    },
+    "e4b3478bd361e989176cb0e827ded8e9875b924e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 27,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Lobsters",
+      "times_seen": 1,
+      "title": "sneakerweb",
+      "url": "https://sneakerweb.org/"
+    },
+    "e526194317522adc6d6967af20814fe0336dc690": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 26,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "为什么 claude code 桌面版为什么不读取 CLAUDE.md 和 AGENTS.md 这两个文件的内容呢？",
+      "url": "https://segmentfault.com/q/1010000047732766"
+    },
+    "e537c208944501f938ec8e7789666936c01f6c2a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# research",
+      "url": "https://www.futurepedia.io/ai-tools/research-assistant"
+    },
+    "e546aed5236e271a2440af5db7583db54242f71b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "firecrawl/firecrawl",
+      "url": "https://trendshift.io/repositories/14644"
+    },
+    "e56873fb527f2f6fc99fb0d804e51d634ec866a1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "有哪些好用的知识库工具能同时支持文档编写和文件上传管理？",
+      "url": "https://segmentfault.com/q/1010000047961744"
+    },
+    "e5ac57b13a7437b1155922b7a7b14f0219169922": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 62,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Why I Built ngx-local-vault: Bringing Signals, Encryption, and TTL to Angular Storage",
+      "url": "https://dev.to/ysndmr/why-i-built-ngx-local-vault-bringing-signals-encryption-and-ttl-to-angular-storage-3jd6"
+    },
+    "e62f3948c88975f14996a883b458e4f580dc6c77": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# writing generators",
+      "url": "https://www.futurepedia.io/ai-tools/writing-generators"
+    },
+    "e690e95458c3dd4becd81d0569e78aa0a2461e4b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 53,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "[已开源]将《命令与征服：将军：零点行动》原生移植到 macOS、iPhone、iPad",
+      "url": "https://www.appinn.com/command-conquer-generals-zero-hour-native-mac-ios-ipad"
+    },
+    "e7764f24c6138e7e0177e7e42c05bb2e4f83e74f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "dream-num/univer",
+      "url": "https://trendshift.io/repositories/4376"
+    },
+    "e822638717c2391cf787905fce13ad0d7f57720e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "Yuan1z0825/nature-skills",
+      "url": "https://ossinsight.io/analyze/Yuan1z0825/nature-skills"
+    },
+    "e874e436b9ea9cd767638511b820af1faff90dfd": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Trendshift",
+      "times_seen": 1,
+      "title": "alibaba/zvec",
+      "url": "https://trendshift.io/repositories/20830"
+    },
+    "e8e43efdc710dcff5e9c9468e06e3094af613fff": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "AirKaren",
+      "url": "https://www.producthunt.com/products/airkaren"
+    },
+    "e92215021f39534aea83dc6d6d86a23394226a50": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 53,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "Zackriya-Solutions/meetily",
+      "url": "https://github.com/Zackriya-Solutions/meetily"
+    },
+    "ea5f77f1171753a42c044f550fdab493c1e61f79": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSSInsight Trending",
+      "times_seen": 1,
+      "title": "erincatto/box3d",
+      "url": "https://ossinsight.io/analyze/erincatto/box3d"
+    },
+    "ea9a569724f0eb119a010ef0781c04d251a914b7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 43,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView"
+    },
+    "eac43e8e2c9477409fb714fe72942dda3f9584ea": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "阿里语音模型支持影视飓风 100 小时直播",
+      "url": "https://www.oschina.net/news/471509"
+    },
+    "eb04891207a9d4bcbc6603ad534bd8fb03e617fb": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 36,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[问与答] 看到这个帖子「技术人员都不要去碰菠菜、多层次网络营销（传销/MLM）、未经合规许可的离岸数字货币交易所项目？」，我也有个疑问🤔",
+      "url": "https://www.v2ex.com/t/1225624"
+    },
+    "ebaf255824045e1e8b4ab6564292bc600d3836e0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "扎克伯格认为 AI Agent 的开发进展不及预期",
+      "url": "https://www.oschina.net/news/471501"
+    },
+    "ec9691da066ed406159490c0277acb1a70f8d5a0": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "iina/iina",
+      "url": "https://github.com/iina/iina"
+    },
+    "ece08fd6909baf12e2a9edcbc284641ab7c16b65": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[人工智能] 分享我的 gemini 提示词,个人觉得还不错",
+      "url": "https://www.v2ex.com/t/1225598"
+    },
+    "ed494d0215e654f8dcc00a776cc4f0c71a016581": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 44,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Show HN: L9gpu – GPU telemetry that ties each GPU to the K8s pod or Slurm job",
+      "url": "https://news.ycombinator.com/item?id=48811382"
+    },
+    "ee94aa54eca0c91c1cdb85418da29b500610510f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Microsoft Can Track Users via a Windows Device ID",
+      "url": "https://news.ycombinator.com/item?id=48815196"
+    },
+    "ef51c88968b88581133b78c396f2bce21cbc461e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 35,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "CasOS：自带控制面的容器云平台——不用先搭一个 Kubernetes 集群",
+      "url": "https://www.v2ex.com/t/1221540"
+    },
+    "f04303f1ebe0781cea2d05379ed3514a4323d09c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "https://developer.apple.com/design/",
+      "url": "https://developer.apple.com/design"
+    },
+    "f102df380991835deada6aae490e31a4be43107c": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "兄弟们用的最便宜的中转站推荐一下",
+      "url": "https://www.v2ex.com/t/1225518"
+    },
+    "f162199594c3cf2be319e18be4db1deb9a22d4f1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Vida",
+      "url": "https://www.producthunt.com/products/vida-5"
+    },
+    "f228dc6604261ed9189a93a3cf3a46d1bea66f6e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "wlals3003",
+      "url": "https://www.v2ex.com/member/wlals3003"
+    },
+    "f2aa9d6f4ee5cf30a9f049645a486172d1224f80": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 69,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[分享创造] 一个可能被全球老板拉黑的产品！摸鱼，我们是专业的",
+      "url": "https://www.v2ex.com/t/1225616"
+    },
+    "f33249d712f850058e2d63efd79986f7e6b3b3b2": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "bush911",
+      "url": "https://www.v2ex.com/member/bush911"
+    },
+    "f3b6216c812bd9da35bd34cf260aa3151653305b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 37,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Hacker News / Show HN",
+      "times_seen": 1,
+      "title": "Learning to code is still worthwhile",
+      "url": "https://news.ycombinator.com/item?id=48810439"
+    },
+    "f422f2a959f4fd500d1de26be80d62abb43be79a": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 46,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[分享发现] 成功：国行 iPhone air 上激活 giffgaff esim",
+      "url": "https://www.v2ex.com/t/1225621"
+    },
+    "f4dda3a6ef13688dda7e83601245dcadc4fcc87e": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "[分享创造] 独立开发者是怎么推广 App 的？",
+      "url": "https://www.v2ex.com/t/1225594"
+    },
+    "f6122c91ed0efc875106f75ab52325aa30d18fce": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "关于前端Video拍摄兼容性问题？",
+      "url": "https://segmentfault.com/q/1010000047951210"
+    },
+    "f68b0e57898264ce601a749cf2d097c8b8ac193f": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 62,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "claration/Feather",
+      "url": "https://github.com/claration/Feather"
+    },
+    "f76aa5ec9ff5c2a7ef43edee7a43b1d771caccba": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 29,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "V2EX",
+      "times_seen": 1,
+      "title": "http://cocoapods.org/",
+      "url": "http://cocoapods.org/"
+    },
+    "f7cd115bc8d2e5fb38bb4aa69d1067485fdd533b": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 40,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Chondroitin Sulfate Market Expansion Fueled by Wellness Industry Growth",
+      "url": "https://dev.to/market_research_blogs/chondroitin-sulfate-market-expansion-fueled-by-wellness-industry-growth-51gp"
+    },
+    "f8428099087cb85e5d9b95deca5366d184389619": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 24,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "Futurepedia",
+      "times_seen": 1,
+      "title": "# video generators",
+      "url": "https://www.futurepedia.io/ai-tools/video-generators"
+    },
+    "f940f15fd3c62deec0f5da6c0d1fab264d0d73d7": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "“Linux 赢了”，这次没人反对",
+      "url": "https://www.oschina.net/news/471522"
+    },
+    "f95f52ce3e637c496448ec08f7c2fe3a451d0e1d": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 52,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "移动端 / iOS",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "Starmel/OpenSuperWhisper",
+      "url": "https://github.com/Starmel/OpenSuperWhisper"
+    },
+    "fa6538e9d176896d893438e1389a2b9dfb7ff041": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 62,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "GitHub Trending",
+      "times_seen": 1,
+      "title": "steipete/CodexBar",
+      "url": "https://github.com/steipete/CodexBar"
+    },
+    "fa9b89cfd0f1c864b8809cc99bbeda107abf18f1": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 32,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "AI / Coding Agent",
+      "source": "SegmentFault 思否",
+      "times_seen": 1,
+      "title": "Python-based AI Agent能否直接改造为AI-C版本？",
+      "url": "https://segmentfault.com/q/1010000047954942"
+    },
+    "fa9f943b1e2312dba30040b45cce2db39de47345": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 34,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Mira",
+      "url": "https://www.producthunt.com/products/mira-the-ai-moderator"
+    },
+    "faa4f21912550c23699ec6b668144735b062a7c4": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "产品 / 技术资讯",
+      "source": "小众软件",
+      "times_seen": 1,
+      "title": "哔哩漫游项目收到律师函，已删库",
+      "url": "https://www.appinn.com/biliroaming-shutdown"
+    },
+    "fb52281344974be55e46a8d1d06fad1d179302bb": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 38,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开源项目",
+      "source": "OSCHINA 开源中国",
+      "times_seen": 1,
+      "title": "xAI 正式更名为 SpaceXAI",
+      "url": "https://www.oschina.net/news/471520"
+    },
+    "fd127232cae92aca1483e76dcdb68bab8a484322": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 82,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "开发者工具",
+      "source": "DEV.to",
+      "times_seen": 1,
+      "title": "Stop babysitting Claude Code usage limits: how I auto-resume long sessions",
+      "url": "https://dev.to/aicodedoctor/stop-babysitting-claude-code-usage-limits-how-i-auto-resume-long-sessions-4pdp"
+    },
+    "fdcb433c53b66cf13e5cc410ef496ea0cc200bdf": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 23,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "BetaList",
+      "times_seen": 1,
+      "title": "Instabooks",
+      "url": "https://betalist.com/startups/instabooks"
+    },
+    "fe44271c573b204aa3c57e90d0d18e987105ac43": {
+      "first_seen": "2026-07-07T17:19:58+08:00",
+      "last_score": 33,
+      "last_seen": "2026-07-07T17:19:58+08:00",
+      "last_type": "独立开发 / SaaS",
+      "source": "Product Hunt",
+      "times_seen": 1,
+      "title": "Glideo",
+      "url": "https://www.producthunt.com/products/glideo"
+    }
+  },
+  "updated_at": "2026-07-07T17:19:58+08:00",
+  "version": 1
+}

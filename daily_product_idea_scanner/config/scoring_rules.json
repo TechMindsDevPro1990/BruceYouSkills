@@ -1,0 +1,56 @@
+{
+  "max_score": 100,
+  "min_report_score": 35,
+  "duplicate_min_score": 55,
+  "top_new_limit": 10,
+  "top_duplicate_limit": 8,
+  "components": {
+    "pain_strength": 20,
+    "usage_frequency": 15,
+    "indie_feasibility": 15,
+    "technical_difficulty_control": 10,
+    "commercial_potential": 15,
+    "differentiation_space": 10,
+    "tech_stack_match": 10,
+    "viral_potential": 5
+  },
+  "high_signal_sources": {
+    "hacker_news_show": 5,
+    "product_hunt": 5,
+    "github_trending": 5,
+    "trendshift": 4,
+    "ossinsight": 4,
+    "hellogithub": 4,
+    "v2ex": 3,
+    "lobsters": 3
+  },
+  "difficulty_easy_terms": [
+    "template",
+    "chrome extension",
+    "cli",
+    "notion",
+    "wrapper",
+    "dashboard",
+    "plugin",
+    "模板",
+    "插件",
+    "小工具",
+    "命令行",
+    "看板"
+  ],
+  "difficulty_hard_terms": [
+    "infrastructure",
+    "database",
+    "compiler",
+    "model",
+    "training",
+    "distributed",
+    "kernel",
+    "browser engine",
+    "基础设施",
+    "数据库",
+    "编译器",
+    "训练",
+    "分布式"
+  ]
+}

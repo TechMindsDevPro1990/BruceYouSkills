@@ -1,0 +1,2 @@
+# The scanner intentionally uses Python standard-library modules only.
+# Keep this file for future optional dependencies and GitHub Actions consistency.

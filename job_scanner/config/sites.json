@@ -1,0 +1,318 @@
+{
+  "request": {
+    "timeout_seconds": 20,
+    "delay_seconds": 1.0,
+    "max_items_per_source": 80,
+    "user_agent": "DailyIOSJobScanner/1.0 (+local personal job intelligence scanner; respects login, captcha and robots)"
+  },
+  "sources": [
+    {
+      "id": "zhipin_ios_shenzhen",
+      "name": "BOSS直聘",
+      "category": "综合招聘平台",
+      "source_type": "html",
+      "url": "https://www.zhipin.com/web/geek/job?query=iOS&city=101280600",
+      "notes": "常见登录/验证码拦截，失败会记录。"
+    },
+    {
+      "id": "liepin_ios",
+      "name": "猎聘",
+      "category": "综合招聘平台",
+      "source_type": "html",
+      "url": "https://www.liepin.com/zhaopin/?key=iOS",
+      "notes": "搜索页可能反爬或动态渲染。"
+    },
+    {
+      "id": "lagou_ios",
+      "name": "拉勾",
+      "category": "综合招聘平台",
+      "source_type": "html",
+      "url": "https://www.lagou.com/wn/jobs?kd=iOS&city=%E6%B7%B1%E5%9C%B3",
+      "notes": "搜索页可能需要浏览器上下文。"
+    },
+    {
+      "id": "zhaopin_ios",
+      "name": "智联招聘",
+      "category": "综合招聘平台",
+      "source_type": "html",
+      "url": "https://sou.zhaopin.com/?kw=iOS&jl=%E6%B7%B1%E5%9C%B3",
+      "notes": "动态渲染较多。"
+    },
+    {
+      "id": "51job_ios",
+      "name": "前程无忧",
+      "category": "综合招聘平台",
+      "source_type": "html",
+      "url": "https://we.51job.com/pc/search?keyword=iOS&searchType=2&sortType=0",
+      "notes": "动态渲染较多。"
+    },
+    {
+      "id": "maimai_ios_referral",
+      "name": "脉脉",
+      "category": "综合招聘平台",
+      "source_type": "html",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=iOS%E6%8B%9B%E8%81%98",
+      "notes": "通常需要登录，只尝试公开搜索页。"
+    },
+    {
+      "id": "nowcoder_ios_posts",
+      "name": "牛客",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://www.nowcoder.com/search?query=iOS%20%E6%8B%9B%E8%81%98&type=post",
+      "notes": "公开搜索页可能动态渲染。"
+    },
+    {
+      "id": "indeed_cn_ios",
+      "name": "Indeed 中国",
+      "category": "综合招聘平台",
+      "source_type": "html",
+      "url": "https://cn.indeed.com/jobs?q=iOS&l=%E6%B7%B1%E5%9C%B3",
+      "notes": "公开搜索页。"
+    },
+    {
+      "id": "linkedin_cn_ios",
+      "name": "LinkedIn 中国",
+      "category": "综合招聘平台",
+      "source_type": "html",
+      "url": "https://cn.linkedin.com/jobs/search?keywords=iOS&location=%E6%B7%B1%E5%9C%B3",
+      "notes": "可能需要登录或地区限制。"
+    },
+    {
+      "id": "v2ex_jobs_tab",
+      "name": "V2EX Jobs Tab",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://www.v2ex.com/?tab=jobs",
+      "notes": "公开页面，稳定性较好。"
+    },
+    {
+      "id": "v2ex_jobs_node",
+      "name": "V2EX jobs 节点",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://www.v2ex.com/go/jobs",
+      "notes": "公开页面，稳定性较好。"
+    },
+    {
+      "id": "v2ex_remote_node",
+      "name": "V2EX remote 节点",
+      "category": "远程/兼职/外包",
+      "source_type": "html",
+      "url": "https://www.v2ex.com/go/remote",
+      "notes": "公开页面，远程机会优先。"
+    },
+    {
+      "id": "nowcoder_referral_circle",
+      "name": "牛客内推圈",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://www.nowcoder.com/creation/circle/154",
+      "notes": "公开圈子页可能动态渲染。"
+    },
+    {
+      "id": "ruby_china_jobs",
+      "name": "Ruby China Jobs",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://ruby-china.org/jobs",
+      "notes": "公开招聘页。"
+    },
+    {
+      "id": "testerhome_topics",
+      "name": "TesterHome topics",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://testerhome.com/topics",
+      "notes": "公开帖子页，用关键词过滤。"
+    },
+    {
+      "id": "juejin_ios_search",
+      "name": "掘金",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://juejin.cn/search?query=iOS%20%E6%8B%9B%E8%81%98&type=0",
+      "notes": "动态渲染为主，失败会记录。"
+    },
+    {
+      "id": "segmentfault_ios_search",
+      "name": "SegmentFault",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://segmentfault.com/search?q=iOS%20%E6%8B%9B%E8%81%98",
+      "notes": "公开搜索页。"
+    },
+    {
+      "id": "oschina_ios_search",
+      "name": "OSChina",
+      "category": "技术社区/内推",
+      "source_type": "html",
+      "url": "https://www.oschina.net/search?scope=blog&q=iOS%20%E6%8B%9B%E8%81%98",
+      "notes": "公开搜索页。"
+    },
+    {
+      "id": "eleduck_home",
+      "name": "电鸭社区",
+      "category": "远程/兼职/外包",
+      "source_type": "html",
+      "url": "https://eleduck.com/",
+      "notes": "远程和外包混合，需要风险筛选。"
+    },
+    {
+      "id": "eleduck_remote_jobs",
+      "name": "电鸭远程",
+      "category": "远程/兼职/外包",
+      "source_type": "html",
+      "url": "https://eleduck.com/categories/5",
+      "notes": "远程机会优先。"
+    },
+    {
+      "id": "proginn_ios",
+      "name": "程序员客栈",
+      "category": "远程/兼职/外包",
+      "source_type": "html",
+      "url": "https://www.proginn.com/search?keyword=iOS",
+      "notes": "项目制较多，只作为补充。"
+    },
+    {
+      "id": "yuanjisong_ios",
+      "name": "猿急送",
+      "category": "远程/兼职/外包",
+      "source_type": "html",
+      "url": "https://www.yuanjisong.com/job?keyword=iOS",
+      "notes": "项目制较多，只作为补充。"
+    },
+    {
+      "id": "gitwork_ios",
+      "name": "GitWork",
+      "category": "远程/兼职/外包",
+      "source_type": "html",
+      "url": "https://www.gitwork.cn/search?keyword=iOS",
+      "notes": "项目制较多，只作为补充。"
+    },
+    {
+      "id": "github_remote_working",
+      "name": "GitHub remote-working",
+      "category": "远程/兼职/外包",
+      "source_type": "markdown",
+      "url": "https://raw.githubusercontent.com/greatghoul/remote-working/master/README.md",
+      "notes": "公开 GitHub README。"
+    },
+    {
+      "id": "github_remote_work",
+      "name": "GitHub remote-work",
+      "category": "远程/兼职/外包",
+      "source_type": "markdown",
+      "url": "https://raw.githubusercontent.com/jumpcareer/remote-work/master/README.md",
+      "notes": "公开 GitHub README。"
+    },
+    {
+      "id": "bytedance_careers",
+      "name": "字节跳动官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://jobs.bytedance.com/experienced/",
+      "company": "字节跳动",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "tencent_careers",
+      "name": "腾讯招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://careers.tencent.com/",
+      "company": "腾讯",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "join_qq",
+      "name": "腾讯校招/社招",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://join.qq.com/",
+      "company": "腾讯",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "alibaba_careers",
+      "name": "阿里巴巴招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://talent.alibaba.com/",
+      "company": "阿里巴巴",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "meituan_careers",
+      "name": "美团招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://zhaopin.meituan.com/web/social",
+      "company": "美团",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "kuaishou_careers",
+      "name": "快手招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://zhaopin.kuaishou.cn/",
+      "company": "快手",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "xiaohongshu_careers",
+      "name": "小红书招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://job.xiaohongshu.com/",
+      "company": "小红书",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "bilibili_careers",
+      "name": "B站招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://jobs.bilibili.com/",
+      "company": "B站",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "dji_careers",
+      "name": "大疆招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://we.dji.com/zh-CN/",
+      "company": "DJI 大疆",
+      "notes": "官网职位。"
+    },
+    {
+      "id": "baidu_careers",
+      "name": "百度招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://talent.baidu.com/",
+      "company": "百度",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "jd_careers",
+      "name": "京东招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://zhaopin.jd.com/",
+      "company": "京东",
+      "notes": "官网职位，可能动态渲染。"
+    },
+    {
+      "id": "xiaomi_careers",
+      "name": "小米招聘官网",
+      "category": "公司官网职位页",
+      "source_type": "html",
+      "url": "https://hr.xiaomi.com/",
+      "company": "小米",
+      "notes": "官网职位，可能动态渲染。"
+    }
+  ]
+}

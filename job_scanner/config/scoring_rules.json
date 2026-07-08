@@ -1,0 +1,42 @@
+{
+  "weights": {
+    "technical_match": 25,
+    "seniority_match": 15,
+    "location_match": 15,
+    "salary": 10,
+    "business_match": 10,
+    "company_quality": 10,
+    "jd_authenticity": 10,
+    "urgency": 5
+  },
+  "bonuses": {
+    "remote_full_time": 15,
+    "shenzhen": 12,
+    "flutter_ios_hybrid": 12,
+    "objc_and_swift": 8,
+    "mobile_architecture_or_lead": 12,
+    "target_business": 10,
+    "salary_over_30k": 8,
+    "official_career_site": 10,
+    "referral_link": 8,
+    "published_within_24h": 10,
+    "published_within_3d": 5
+  },
+  "penalties": {
+    "outsourcing_onsite": -20,
+    "salary_under_20k": -15,
+    "android_only": -15,
+    "junior_flutter_only": -15,
+    "vague_description": -10,
+    "headhunter_hidden_company": -10,
+    "long_term_refresh": -10,
+    "low_salary_mixed_requirements": -15,
+    "heavy_overtime": -10,
+    "unknown_time": -5
+  },
+  "thresholds": {
+    "high_salary_k": 30,
+    "low_salary_k": 20,
+    "long_term_refresh_seen_count": 4
+  }
+}
